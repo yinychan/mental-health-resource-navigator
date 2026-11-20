@@ -8,5 +8,50 @@
     "url": "https://www.samhsa.gov/mental-health/what-is-mental-health/conditions/anxiety",
     "description": "Occasional anxiety is an expected part of life. You might feel anxious when faced with a problem at work, before taking a test, or before making an important decision. But anxiety disorders involve more than temporary worry or fear. For a person with an anxiety disorder, the anxiety does not go away and can get worse over time. The symptoms can interfere with daily activities such as job performance, schoolwork, and relationships.",
     "tags": ["anxiety", "gad", "symptoms"]
+  },
+  {
+  "id": 2,
+  "title": "Anxiety Disorders",
+  "source": "NIMH",
+  "type": "webpage",
+  "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+  "description": "Information about anxiety disorders, including symptoms, risk factors, and treatment options.",
+  "tags": ["anxiety", "symptoms", "treatment"]
+},
+  {
+    "id": 3,
+    "title": "Anxiety, Fear and Panic",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/",
+    "description": "Explains common physical, emotional, and behavioral symptoms of anxiety and panic attacks. Offers practical self-help suggestions, including exercise, breathing techniques, and talking to others, as well as guidance on getting professional support.",
+    "tags": ["anxiety", "fear", "panic attacks", "symptoms", "self-help", "coping strategies"]
+  },
+  {
+    "id": 4,
+    "title": "Self-help CBT Techniques",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/",
+    "description": "Introduces cognitive behavioural therapy (CBT) and practical self-help techniques for managing unhelpful thoughts, worries, and fears. Includes guidance on reframing thoughts, solving problems, building healthy habits, and coping with life's challenges.",
+    "tags": ["cbt", "cognitive behavioural therapy", "negative thoughts", "anxiety", "self-help", "coping skills"]
+  },
+  {
+    "id": 5,
+    "title": "Mental Wellbeing Audio Guides",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/mental-wellbeing-audio-guides/",
+    "description": "A collection of audio guides offering self-help advice for low mood, depression, anxiety, sleep problems, low confidence, and unhelpful thinking. Includes relaxation techniques and practical suggestions for improving mental wellbeing.",
+    "tags": ["mental wellbeing", "audio guides", "anxiety", "depression", "sleep", "relaxation", "self-help"]
+  },
+  {
+    "id": 6,
+    "title": "My Mental Health: Do I Need Help?",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/my-mental-health-do-i-need-help",
+    "description": "Provides guidance on recognizing mental health symptoms and understanding when to seek professional help. Describes self-care strategies for milder symptoms and options for treatment and crisis support when symptoms are severe.",
+    "tags": ["mental health", "seeking help", "self-care", "symptoms", "professional support", "treatment"]
   }
 ]
