@@ -53,5 +53,108 @@
     "url": "https://www.nimh.nih.gov/health/publications/my-mental-health-do-i-need-help",
     "description": "Provides guidance on recognizing mental health symptoms and understanding when to seek professional help. Describes self-care strategies for milder symptoms and options for treatment and crisis support when symptoms are severe.",
     "tags": ["mental health", "seeking help", "self-care", "symptoms", "professional support", "treatment"]
-  }
+  },
+  
+{
+  "id": 7,
+  "title": "Generalized Anxiety Disorder: What You Need to Know",
+  "source": "NIMH",
+  "type": "webpage",
+  "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+  "description": "Explains generalized anxiety disorder (GAD), including excessive worry, physical and emotional symptoms, risk factors, diagnosis, and treatment options such as psychotherapy and medication.",
+  "tags": ["anxiety", "generalized anxiety disorder", "gad", "symptoms", "treatment"]
+},
+{
+  "id": 8,
+  "title": "Coordinated Treatment Approach Improves Anxiety Symptoms",
+  "source": "NIMH",
+  "type": "webpage",
+  "url": "https://www.nimh.nih.gov/news/science-updates/2010/coordinated-treatment-approach-improves-anxiety-symptoms",
+  "description": "An archived 2010 research update about a coordinated care approach for anxiety disorders in primary care settings, including the use of cognitive behavioral therapy and medication.",
+  "tags": ["anxiety", "research", "collaborative care", "cbt", "treatment"]
+},
+{
+  "id": 9,
+  "title": "Depression in Women: 4 Things to Know",
+  "source": "NIMH",
+  "type": "webpage",
+  "url": "https://www.nimh.nih.gov/health/publications/depression-in-women",
+  "description": "Provides information about depression in women, including common symptoms, contributing factors, treatment options, and ways to seek professional help.",
+  "tags": ["depression", "women", "symptoms", "treatment", "mental health"]
+},
+{
+  "id": 10,
+  "title": "7 Anxiety Hacks: How to Manage Stress and Worry in the Moment",
+  "source": "MD Anderson Cancer Center",
+  "type": "webpage",
+  "url": "https://www.mdanderson.org/cancerwise/anxiety-hacks--7-tools-to-manage-stress-and-worry-in-the-moment.h00-159537378.html",
+  "description": "Presents seven practical tools for managing anxiety, stress, and worry in everyday situations, including grounding and other techniques for coping with anxious feelings.",
+  "tags": ["anxiety", "stress management", "worry", "coping strategies", "grounding"]
+},
+{
+  "id": 11,
+  "title": "Identifying and Coping with Health Anxiety",
+  "source": "PTCOA",
+  "type": "webpage",
+  "url": "https://www.ptcoa.com/identifying-and-coping-with-health-anxiety",
+  "description": "Discusses health anxiety, including excessive worry about illness, common signs, and strategies for managing health-related fears and concerns.",
+  "tags": ["health anxiety", "illness anxiety", "worry", "coping skills", "mental health"]
+},
+{
+  "id": 12,
+  "title": "Coping with Anxiety: Strategies to Regain Control",
+  "source": "University of Utah Health",
+  "type": "webpage",
+  "url": "https://healthcare.utah.edu/healthfeed/2025/02/coping-anxiety-strategies-regain-control",
+  "description": "Offers strategies for coping with anxiety, managing anxious thoughts, and regaining a sense of control through practical mental health techniques.",
+  "tags": ["anxiety", "coping strategies", "stress", "self-care", "mental wellbeing"]
+},
+  
+{
+  "id": 13,
+  "title": "Anxiety Management Strategies",
+  "source": "Beyond Blue",
+  "type": "webpage",
+  "url": "https://www.beyondblue.org.au/mental-health/anxiety/treatments-for-anxiety/anxiety-management-strategies",
+  "description": "Introduces practical strategies for managing anxiety, including slow breathing, progressive muscle relaxation, mindfulness, healthy lifestyle habits, challenging negative self-talk, and scheduling worry time.",
+  "tags": ["anxiety", "anxiety management", "breathing exercises", "muscle relaxation", "mindfulness", "self-care", "coping strategies"]
+},
+{
+  "id": 14,
+  "title": "I Feel Anxious: 10 Tips for Dealing with Anxiety",
+  "source": "HelpGuide",
+  "type": "webpage",
+  "url": "https://www.helpguide.org/mental-health/anxiety/tips-for-dealing-with-anxiety",
+  "description": "Provides ten practical tips for dealing with anxiety, including identifying triggers, physical activity, grounding techniques, mindfulness, meditation, breathing exercises, reframing negative thoughts, social support, and seeking professional help.",
+  "tags": ["anxiety", "coping skills", "grounding", "mindfulness", "meditation", "negative thoughts", "stress management"]
+},
+{
+  "id": 15,
+  "title": "Health Anxiety Self-help Guide",
+  "source": "Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",
+  "type": "webpage",
+  "url": "https://selfhelp.cntw.nhs.uk/self-help-guides/health-anxiety/print/678",
+  "description": "A self-help guide explaining health anxiety, including excessive worry about illness, repeated reassurance seeking, checking physical symptoms, and changes in behavior. Provides exercises and strategies for understanding and managing health-related worries.",
+  "tags": ["health anxiety", "illness anxiety", "self-help", "reassurance seeking", "symptoms", "coping strategies", "nhs"]
+},
+{
+  "id": 16,
+  "title": "Managing and Treating Anxiety",
+  "source": "Better Health Channel",
+  "type": "webpage",
+  "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/anxiety-treatment-options",
+  "description": "Explains approaches to managing and treating anxiety disorders, including relaxation, breathing techniques, mindfulness, cognitive and behavioral therapy, exercise, medication, and support groups. Provides information on where to seek help.",
+  "tags": ["anxiety", "treatment", "cognitive therapy", "behavioral therapy", "medication", "relaxation", "mental health support"]
+},
+  
+{
+  "id": 17,
+  "title": "7 Tips for Coping with an Anxiety Disorder",
+  "source": "Mayo Clinic Health System",
+  "type": "video",
+  "url": "https://www.youtube.com/watch?v=UexvVBbnetA",
+  "description": "An educational video from Mayo Clinic Health System offering seven tips for coping with an anxiety disorder. It discusses practical anxiety management strategies and lifestyle factors that may affect anxiety, including caffeine, alcohol, and drug use.",
+  "tags": ["anxiety", "anxiety disorder", "coping strategies", "anxiety management", "self-help", "lifestyle", "caffeine"]
+}
+
 ]
