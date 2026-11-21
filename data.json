@@ -155,6 +155,146 @@
   "url": "https://www.youtube.com/watch?v=UexvVBbnetA",
   "description": "An educational video from Mayo Clinic Health System offering seven tips for coping with an anxiety disorder. It discusses practical anxiety management strategies and lifestyle factors that may affect anxiety, including caffeine, alcohol, and drug use.",
   "tags": ["anxiety", "anxiety disorder", "coping strategies", "anxiety management", "self-help", "lifestyle", "caffeine"]
+},
+
+{
+  "id": 18,
+  "title": "ADHD and emotions",
+  "source": "Understood.org",
+  "type": "webpage",
+  "url": "https://www.understood.org/en/articles/adhd-and-emotions-what-you-need-to-know",
+  "description": "An educational article from Understood.org explaining how ADHD can affect emotions and providing strategies for managing emotional challenges.",
+  "tags": ["ADHD", "emotions", "self-help", "mental health", "coping strategies", "neurodivergence"]
+},
+
+{
+  "id": 19,
+  "title": "An ADHD diagnosis in adulthood comes with challenges and benefits",
+  "source": "American Psychological Association (APA)",
+  "type": "article",
+  "url": "https://www.apa.org/monitor/2023/03/adult-adhd-diagnosis",
+  "description": "For adults, undiagnosed ADHD symptoms can lead to chronic stress and low self-esteem.",
+  "tags": ["ADHD", "late diagnosis", "ADHD in adulthood", "mental health", "self-esteem", "neurodivergence"]
+},
+
+{
+  "id": 20,
+  "title": "Emotional dysregulation is part of ADHD. See how psychologists are helping",
+  "source": "American Psychological Association (APA)",
+  "type": "article",
+  "url": "https://www.apa.org/monitor/2023/03/adult-adhd-diagnosis",
+  "description": "By understanding the science of ADHD and emotion dysregulation, psychologists can offer better support",
+  "tags": ["ADHD", "emotions", "ADHD in kids", "expert-led help", "neurodivergence", "ADHD in childhood"]
+},
+
+{
+  "id": 21,
+  "title": "Overthinking everything? How to break free from \"analysis paralysis\"",
+  "source": "Understood.org",
+  "type": "webpage",
+  "url": "https://www.understood.org/en/blog/overthinking-everything-how-to-break-free-from-analysis-paralysis",
+  "description": "You can't simply think your way out of overthinking, especially when your brain feels frozen. What helps is building your toolkit before you need it.",
+  "tags": ["ADHD", "overthinking", "analysis paralysis", "ADHD in women", "neurodivergence"]
+},
+
+{
+  "id": 22,
+  "title": "Complexity of ADHD With Comorbid Disorders",
+  "source": "American Psychological Association (APA)",
+  "type": "video",
+  "url": "https://www.apa.org/education-career/training/promotions/pearson-comorbid-disorders",
+  "description": "This webinar will describe various types of comorbid disorders often associated with ADHD and will include ways psychologists can take comorbid disorders into account in assessment and treatment of clients with ADHD.  ",
+  "tags": ["ADHD", "comorbidities", "executive function", "webinar", "neurodivergence", "executive dysfunction"]
+},
+
+{
+  "id": 23,
+  "title": "How to navigate adulthood on the autism spectrum",
+  "source": "American Psychological Association (APA)",
+  "type": "article",
+  "url": "https://www.apa.org/monitor/2023/11/adults-autism-spectrum",
+  "description": "A dearth of research on, and services for, autistic adults compounds social and emotional challenges",
+  "tags": ["Autism", "masking", "stress", "comorbities", "neurodivergence"]
+},
+
+{
+  "id": 24,
+  "title": "Helping people with autism reach their full potential",
+  "source": "American Psychological Association (APA)",
+  "type": "article",
+  "url": "https://www.apa.org/monitor/2020/07/autism-potential",
+  "description": "Psychologists are working from many angles to enhance the lives of people with autism, including helping them navigate social and emotional challenges, and supporting their mental health.",
+  "tags": ["Autism", "Autism in infancy", "ABA", "Autism and life transitions", "neurodivergence"]
+},
+
+{
+  "id": 25,
+  "title": "Your Kid Isn't Lazy. Their Brain Is Wired for Momentum. | Dr. Alex Reed on ADHD in the Teen Years",
+  "source": "Good Inside",
+  "type": "video",
+  "url": "https://www.youtube.com/watch?v=VOLnQFrmKBU",
+  "description": "Middle school strips away the training wheels. Elementary school's one teacher becomes six. The hand-holding disappears. For a kid with ADHD, that's when a lot of quiet fear starts, both theirs and their parents'.",
+  "tags": ["ADHD", "parenting", "ADHD in teens", "neurodivergence"]
+},
+
+{
+  "id": 26,
+  "title": "The Overlap Between ADHD, Neurodivergence, and Deeply Feeling Kids",
+  "source": "Good Inside",
+  "type": "podcast",
+  "url": "https://www.youtube.com/watch?v=5qml55wGFxc",
+  "description": "Where ADHD, neurodivergence, and the \"deeply feeling kid\" temperament overlap - and what that means for how you parent your child.",
+  "tags": ["ADHD", "parenting", "ADHD in kids", "neurodivergence", "ADHD in childhood"]
+},
+
+{
+  "id": 27,
+  "title": "ADHD Beyond the Label with Penn and Kim Holderness",
+  "source": "Good Inside",
+  "type": "video",
+  "url": "https://www.youtube.com/watch?v=Ig8h0XD45mA",
+  "description": "ADHD isn't about deficits; it's about difference. Dr. Becky talks with Kim and Penn Holderness about emotional intensity, Deeply Feeling Kids, and why connection matters more than correction.",
+  "tags": ["ADHD", "parenting", "neurodivergence"]
+},
+
+{
+  "id": 28,
+  "title": "@TheOTButterfly on Parenting Neurodivergent Kids",
+  "source": "Good Inside",
+  "type": "podcast",
+  "url": "https://www.youtube.com/watch?v=evPwe1sEh6k",
+  "description": "Parenting neurodivergent kids, whose brains process the world in unique ways, and offer practical strategies to support their needs",
+  "tags": ["ADHD", "parenting", "neurodivergence", "sensory processing", "occupational therapy"]
+},
+
+{
+  "id": 29,
+  "title": "18 Hidden Signs of Adult ADHD Most People Miss | Dr. Judy Ho",
+  "source": "MedCircle",
+  "type": "video",
+  "url": "https://www.youtube.com/watch?v=lXA8yNwnIg4",
+  "description": "Clinical psychologist Dr. Judy Ho breaks down 18 of the most commonly missed signs of adult ADHD, from subtle inattentive traits to hidden hyperactive and impulsive patterns that hide in plain sight.",
+  "tags": ["ADHD", "ADHD in adulthood", "neurodivergence", "executive function", "executive dysfunction"]
+},
+
+{
+  "id": 30,
+  "title": "ADHD or Anxiety?",
+  "source": "MedCircle",
+  "type": "video",
+  "url": "https://www.youtube.com/watch?v=yJM_GeKdZ6c",
+  "description": "According to dual board-certified psychiatrist Dr. Kristy Lamb, \"when we are anxious, ADHD symptoms can be worse.\" Kyle Kittleson and Dr. Kristy Lamb break down the differences between ADHD and anxiety.",
+  "tags": ["ADHD", "anxiety", "neurodivergence", "mental health"]
+},
+
+{
+  "id": 31,
+  "title": "Early detection could change autism diagnosis, with Geraldine Dawson, PhD",
+  "source": "American Psychological Association (APA)",
+  "type": "video",
+  "url": "https://www.youtube.com/watch?v=yJM_GeKdZ6c",
+  "description": "About one in 36 children in the U.S. has been diagnosed with autism spectrum disorder. Geraldine Dawson, PhD, of Duke University, discusses why the number of diagnoses has risen so steeply in recent years, why it’s more common in boys than girls, and how research using artificial intelligence and brain biomarkers is making it possible to detect autism risk at younger ages than before – even in infancy.",
+  "tags": ["autism", "early detection", "neurodivergence", "mental health"]
 }
 
 ]
