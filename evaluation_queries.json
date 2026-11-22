@@ -1,0 +1,43 @@
+
+[
+  {
+    "id": 1,
+    "query": "How can I manage anxiety?"
+  },
+  {
+    "id": 2,
+    "query": "What are the symptoms of depression?"
+  },
+  {
+    "id": 3,
+    "query": "How can I cope with stress at work?"
+  },
+  {
+    "id": 4,
+    "query": "What can I do if I have trouble sleeping?"
+  },
+  {
+    "id": 5,
+    "query": "How can I deal with panic attacks?"
+  },
+  {
+    "id": 6,
+    "query": "What are the signs of PTSD?"
+  },
+  {
+    "id": 7,
+    "query": "When should I seek professional mental health help?"
+  },
+  {
+    "id": 8,
+    "query": "How can I manage negative thoughts?"
+  },
+  {
+    "id": 9,
+    "query": "What are the treatments for anxiety disorders?"
+  },
+  {
+    "id": 10,
+    "query": "How can I cope with loneliness?"
+  }
+]
