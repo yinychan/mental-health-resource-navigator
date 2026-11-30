@@ -1,300 +1,1203 @@
-
 [
   {
     "id": 1,
+    "title": "ADHD and emotions",
+    "source": "Understood.org",
+    "type": "webpage",
+    "url": "https://www.understood.org/en/articles/adhd-and-emotions-what-you-need-to-know",
+    "description": "An educational article from Understood.org explaining how ADHD can affect emotions and providing strategies for managing emotional challenges.",
+    "tags": [
+      "adhd",
+      "emotions",
+      "self-help",
+      "mental health",
+      "coping strategies",
+      "neurodivergence"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 2,
+    "title": "An ADHD diagnosis in adulthood comes with challenges and benefits",
+    "source": "American Psychological Association (APA)",
+    "type": "article",
+    "url": "https://www.apa.org/monitor/2023/03/adult-adhd-diagnosis",
+    "description": "For adults, undiagnosed ADHD symptoms can lead to chronic stress and low self-esteem.",
+    "tags": [
+      "adhd",
+      "late diagnosis",
+      "adhd in adulthood",
+      "mental health",
+      "self-esteem",
+      "neurodivergence"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 3,
+    "title": "Emotional dysregulation is part of ADHD. See how psychologists are helping",
+    "source": "American Psychological Association (APA)",
+    "type": "article",
+    "url": "https://www.apa.org/monitor/2024/04/adhd-managing-emotion-dysregulation",
+    "description": "By understanding the science of ADHD and emotion dysregulation, psychologists can offer better support",
+    "tags": [
+      "adhd",
+      "emotions",
+      "adhd in kids",
+      "expert-led help",
+      "neurodivergence",
+      "adhd in childhood"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 4,
+    "title": "Overthinking everything? How to break free from \"analysis paralysis\"",
+    "source": "Understood.org",
+    "type": "webpage",
+    "url": "https://www.understood.org/en/blog/overthinking-everything-how-to-break-free-from-analysis-paralysis",
+    "description": "Explains analysis paralysis in the context of ADHD in women, including feeling frozen when faced with competing tasks, decisions, or overwhelming responsibilities. Discusses why overthinking can make it difficult to choose a starting point and why trying to think harder may not resolve the problem. Emphasizes developing coping tools before moments of overwhelm and understanding difficulties with task initiation rather than interpreting them as laziness.",
+    "tags": [
+      "adhd",
+      "overthinking",
+      "analysis paralysis",
+      "adhd in women",
+      "neurodivergence",
+      "task initiation",
+      "decision making",
+      "overwhelm"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 5,
+    "title": "Complexity of ADHD With Comorbid Disorders",
+    "source": "Pearson (hosted by APA)",
+    "type": "video",
+    "url": "https://www.apa.org/education-career/training/promotions/pearson-comorbid-disorders",
+    "description": "A sponsored professional webinar examining ADHD and co-occurring psychiatric disorders. Discusses the importance of considering additional disorders when assessing ADHD symptoms and planning treatment, including the role of executive functioning difficulties. Intended for clinicians seeking to understand how comorbidity can complicate evaluation and management.",
+    "tags": [
+      "adhd",
+      "comorbidities",
+      "executive function",
+      "webinar",
+      "neurodivergence",
+      "executive dysfunction",
+      "sponsored webinar",
+      "clinical assessment"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 6,
+    "title": "Your Kid Isn't Lazy. Their Brain Is Wired for Momentum. | Dr. Alex Reed on ADHD in the Teen Years",
+    "source": "Good Inside",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=VOLnQFrmKBU",
+    "description": "Middle school strips away the training wheels. Elementary school's one teacher becomes six. The hand-holding disappears. For a kid with ADHD, that's when a lot of quiet fear starts, both theirs and their parents'.",
+    "tags": [
+      "adhd",
+      "parenting",
+      "adhd in teens",
+      "neurodivergence"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 7,
+    "title": "The Overlap Between ADHD, Neurodivergence, and Deeply Feeling Kids",
+    "source": "Good Inside",
+    "type": "podcast",
+    "url": "https://www.youtube.com/watch?v=5qml55wGFxc",
+    "description": "Where ADHD, neurodivergence, and the \"deeply feeling kid\" temperament overlap - and what that means for how you parent your child.",
+    "tags": [
+      "adhd",
+      "parenting",
+      "adhd in kids",
+      "neurodivergence",
+      "adhd in childhood"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 8,
+    "title": "ADHD Beyond the Label with Penn and Kim Holderness",
+    "source": "Good Inside",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=Ig8h0XD45mA",
+    "description": "ADHD isn't about deficits; it's about difference. Dr. Becky talks with Kim and Penn Holderness about emotional intensity, Deeply Feeling Kids, and why connection matters more than correction.",
+    "tags": [
+      "adhd",
+      "parenting",
+      "neurodivergence"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 9,
+    "title": "@TheOTButterfly on Parenting Neurodivergent Kids",
+    "source": "Good Inside",
+    "type": "podcast",
+    "url": "https://www.youtube.com/watch?v=evPwe1sEh6k",
+    "description": "Parenting neurodivergent kids, whose brains process the world in unique ways, and offer practical strategies to support their needs",
+    "tags": [
+      "adhd",
+      "parenting",
+      "neurodivergence",
+      "sensory processing",
+      "occupational therapy"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 10,
+    "title": "18 Hidden Signs of Adult ADHD Most People Miss | Dr. Judy Ho",
+    "source": "MedCircle",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=lXA8yNwnIg4",
+    "description": "Clinical psychologist Dr. Judy Ho breaks down 18 of the most commonly missed signs of adult ADHD, from subtle inattentive traits to hidden hyperactive and impulsive patterns that hide in plain sight.",
+    "tags": [
+      "adhd",
+      "adhd in adulthood",
+      "neurodivergence",
+      "executive function",
+      "executive dysfunction"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 11,
+    "title": "ADHD or Anxiety?",
+    "source": "MedCircle",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=yJM_GeKdZ6c",
+    "description": "According to dual board-certified psychiatrist Dr. Kristy Lamb, \"when we are anxious, ADHD symptoms can be worse.\" Kyle Kittleson and Dr. Kristy Lamb break down the differences between ADHD and anxiety.",
+    "tags": [
+      "adhd",
+      "anxiety",
+      "neurodivergence",
+      "mental health"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 12,
+    "title": "Diagnosing ADHD",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/adhd/diagnosis/",
+    "description": "Explains the multistep process of diagnosing ADHD in children and why no single test can establish the condition. Discusses collecting information about behavior across settings, including home and school, and considering other explanations for symptoms such as sleep problems, anxiety, depression, and learning disabilities. Describes the role of healthcare professionals in evaluating persistent attention and behavioral concerns.",
+    "tags": [
+      "adhd",
+      "diagnosis",
+      "children",
+      "differential diagnosis",
+      "assessment"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 13,
+    "title": "Treatment of ADHD",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/adhd/treatment/index.html",
+    "description": "Reviews age-specific approaches to treating childhood ADHD, including behavioral interventions and medication. Discusses training parents in behavior management, supporting children in classrooms, and coordinating care between families, educators, and clinicians. Highlights behavioral parent training for younger children and the importance of selecting and monitoring treatment according to individual needs.",
+    "tags": [
+      "adhd",
+      "treatment",
+      "parent training",
+      "medication",
+      "classroom"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 14,
+    "title": "Clinical Care of ADHD in Children",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/adhd/hcp/clinical-care/",
+    "description": "Summarizes clinical guidance for evaluating and treating ADHD in children and adolescents. Discusses gathering information from parents and teachers, using symptom rating scales, and assessing coexisting developmental, behavioral, and emotional conditions. Covers behavioral interventions, medication monitoring, educational accommodations, individualized education programs, and coordination between healthcare providers and schools.",
+    "tags": [
+      "adhd",
+      "clinical guidance",
+      "school accommodations",
+      "iep",
+      "504 plan"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 15,
+    "title": "Attention deficit hyperactivity disorder (ADHD)",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/",
+    "description": "Introduces ADHD as a condition affecting attention, activity levels, and impulse control. Describes difficulties with concentration, organization, restlessness, and managing everyday responsibilities. Explains why persistent symptoms may require assessment and discusses the role of treatment and practical support in managing their effects on education, employment, and daily life.",
+    "tags": [
+      "adhd",
+      "symptoms",
+      "diagnosis",
+      "treatment"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 16,
+    "title": "ADHD in children and young people",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/adhd-children-teenagers/",
+    "description": "Discusses ADHD symptoms in children and adolescents, including difficulties with attention, restlessness and impulsivity. Explains the process of seeking professional assessment and the role of school observations, developmental history and support for children experiencing difficulties in everyday settings.",
+    "tags": [
+      "adhd",
+      "children",
+      "adolescents",
+      "assessment",
+      "school support"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 17,
+    "title": "ADHD treatment",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/treatment/",
+    "description": "Discusses treatment and management options for ADHD, including medication and psychological or behavioral support. Explains the importance of tailoring treatment to individual symptoms and functional needs, with professional follow-up to assess effectiveness and tolerability. Addresses management of difficulties with attention, impulsivity, and everyday responsibilities.",
+    "tags": [
+      "adhd",
+      "medication",
+      "therapy",
+      "management"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 18,
+    "title": "Attention-Deficit/Hyperactivity Disorder",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd",
+    "description": "Provides a clinical overview of ADHD as a developmental disorder characterized by persistent inattention, hyperactivity, or impulsivity. Discusses how symptoms can interfere with learning, work, relationships, and daily functioning across the lifespan. Introduces diagnostic evaluation, treatment approaches, and ongoing research into the condition.",
+    "tags": [
+      "adhd",
+      "inattention",
+      "impulsivity",
+      "diagnosis"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 19,
+    "title": "ADHD in Adults: 4 Things to Know",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know",
+    "description": "Explains persistent adult ADHD symptoms, including disorganization, procrastination, difficulty managing time, losing belongings, interrupting others and struggling to finish projects. Discusses how symptoms affect work and relationships, why childhood symptoms can go unrecognized, and the use of interviews, rating scales and childhood records in assessment. Describes medication, psychotherapy, coaching and possible workplace accommodations.",
+    "tags": [
+      "adhd",
+      "adult adhd",
+      "late diagnosis",
+      "executive function",
+      "procrastination",
+      "workplace accommodations"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 20,
+    "title": "Attention-Deficit/Hyperactivity Disorder: What You Need to Know",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know",
+    "description": "Describes ADHD presentations and how symptoms change from childhood through adulthood. Explains diagnostic requirements including childhood onset, persistence and impairment in multiple settings, and the need to rule out other explanations. Discusses medication, behavioral and cognitive behavioral therapy, parent education and practical strategies including routines, written reminders, prioritizing tasks and breaking projects into smaller steps.",
+    "tags": [
+      "adhd",
+      "diagnosis",
+      "treatment",
+      "time management",
+      "organization",
+      "parent education"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 21,
+    "title": "About ADHD",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/adhd/about/index.html",
+    "description": "Introduces ADHD in children and describes inattentive, hyperactive-impulsive, and combined presentations. Discusses signs such as forgetfulness, distractibility, difficulty waiting, and excessive activity in relation to developmental expectations. Provides an overview of possible risk factors, professional diagnosis, and treatment approaches.",
+    "tags": [
+      "adhd",
+      "children",
+      "symptoms"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 22,
+    "title": "Symptoms of ADHD",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/adhd/signs-symptoms/index.html",
+    "description": "Describes inattentive, hyperactive-impulsive and combined ADHD presentations. Discusses childhood signs such as forgetfulness, losing belongings, distractibility, fidgeting, excessive talking, interrupting and difficulty waiting. Explains how persistent symptoms can interfere with learning, friendships and daily responsibilities and how presentation may change over time.",
+    "tags": [
+      "adhd",
+      "inattention",
+      "hyperactivity",
+      "impulsivity",
+      "children",
+      "school"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 23,
+    "title": "Parent Training in Behavior Management for ADHD",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/adhd/treatment/behavior-therapy.html",
+    "description": "Explains behavioral parent training as an approach to supporting children with ADHD. Discusses how caregivers can establish predictable routines, reinforce desired behavior, and respond consistently to difficulties. Emphasizes the role of parents in practicing behavior management strategies and supporting children's functioning in everyday family environments.",
+    "tags": [
+      "adhd",
+      "parenting",
+      "behavior therapy"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 24,
+    "title": "ADHD in the Classroom",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/adhd/school-success/index.html",
+    "description": "Discusses educational interventions and classroom accommodations for students with ADHD. Addresses difficulties with attention, organization, completing assignments, and managing distractions during instruction. Explores how teachers and families can coordinate behavioral and organizational supports and adapt learning environments to individual educational needs.",
+    "tags": [
+      "adhd",
+      "school",
+      "accommodations"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 25,
+    "title": "Attention deficit hyperactivity disorder: diagnosis and management",
+    "source": "NICE",
+    "type": "webpage",
+    "url": "https://www.nice.org.uk/guidance/ng87",
+    "description": "Clinical guideline covering recognition, referral, diagnosis, and management of ADHD across childhood and adulthood. Addresses individualized treatment planning, environmental adjustments, educational and occupational circumstances, and support for families. Discusses the role of clinical monitoring and reviewing treatment according to changing needs and functioning.",
+    "tags": [
+      "adhd",
+      "clinical guideline",
+      "management"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 26,
+    "title": "Succeeding in the Workplace",
+    "source": "CHADD",
+    "type": "webpage",
+    "url": "https://chadd.org/for-adults/succeeding-in-the-workplace/",
+    "description": "Describes workplace challenges associated with adult ADHD, including managing paperwork, distractions, time, long-term projects and communication with colleagues. Offers practical strategies such as creating filing systems, dividing complex projects into manageable stages, seeking feedback and finding work arrangements suited to individual strengths and needs.",
+    "tags": [
+      "adhd",
+      "workplace",
+      "executive function",
+      "organization",
+      "time management",
+      "communication"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 27,
+    "title": "ADHD in Adults",
+    "source": "CHADD",
+    "type": "webpage",
+    "url": "https://chadd.org/for-adults/overview/",
+    "description": "Introduces the impact of ADHD on adult responsibilities, including planning, prioritization, organization, and sustaining attention. Discusses how executive functioning difficulties can affect employment, household tasks, and interpersonal relationships. Provides an entry point to adult-focused education and resources for managing everyday challenges.",
+    "tags": [
+      "adhd",
+      "adult adhd",
+      "daily living"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 28,
+    "title": "ADHD and Parenting",
+    "source": "CHADD",
+    "type": "webpage",
+    "url": "https://chadd.org/for-parents/overview/",
+    "description": "Introduces resources for parents and caregivers of children with ADHD, addressing behavior, learning, and everyday family responsibilities. Discusses understanding children's needs, communicating with educators, and finding appropriate support. Focuses on helping families navigate routines and school-related challenges associated with attention and executive functioning difficulties.",
+    "tags": [
+      "adhd",
+      "parenting",
+      "children"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 29,
+    "title": "Workplace Issues",
+    "source": "CHADD",
+    "type": "webpage",
+    "url": "https://chadd.org/for-adults/workplace-issues/",
+    "description": "Explores how ADHD can affect workplace performance through difficulties with organization, time management, attention, and meeting expectations. Discusses the relationship between job demands, working environments, and individual functioning. Addresses practical support and potential workplace accommodations for adults managing ADHD-related challenges.",
+    "tags": [
+      "adhd",
+      "work",
+      "accommodations"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 30,
+    "title": "Relationships and Social Skills",
+    "source": "CHADD",
+    "type": "webpage",
+    "url": "https://chadd.org/for-adults/relationships-social-skills/",
+    "description": "Discusses how ADHD symptoms can affect close relationships and social interactions, including listening, impulsive responses, and sharing responsibilities. Explores interpersonal difficulties that may arise when attention or organizational challenges are misunderstood. Addresses communication and social skills as areas of support for adults with ADHD.",
+    "tags": [
+      "adhd",
+      "relationships",
+      "communication"
+    ],
+    "category": "ADHD"
+  },
+  {
+    "id": 31,
+    "title": "How to navigate adulthood on the autism spectrum",
+    "source": "American Psychological Association (APA)",
+    "type": "article",
+    "url": "https://www.apa.org/monitor/2023/11/adults-autism-spectrum",
+    "description": "Examines the experiences of autistic adults and the shortage of research and services available beyond childhood. Discusses social and emotional challenges, masking autistic characteristics, stress, and co-occurring mental health concerns. Highlights the need for adult-focused services and support that recognizes individual needs during life transitions and everyday participation.",
+    "tags": [
+      "autism",
+      "masking",
+      "stress",
+      "comorbities",
+      "neurodivergence"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 32,
+    "title": "Helping people with autism reach their full potential",
+    "source": "American Psychological Association (APA)",
+    "type": "article",
+    "url": "https://www.apa.org/monitor/2020/07/autism-potential",
+    "description": "Explores How psychologists are working from many angles to enhance the lives of people with autism, including helping them navigate social and emotional challenges, and supporting their mental health.",
+    "tags": [
+      "autism",
+      "autism in infancy",
+      "aba",
+      "autism and life transitions",
+      "neurodivergence"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 33,
+    "title": "Early detection could change autism diagnosis, with Geraldine Dawson, PhD",
+    "source": "American Psychological Association (APA)",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=OClhxor5oNE",
+    "description": "About one in 36 children in the U.S. has been diagnosed with autism spectrum disorder. Geraldine Dawson, PhD, of Duke University, discusses why the number of diagnoses has risen so steeply in recent years, why it’s more common in boys than girls, and how research using artificial intelligence and brain biomarkers is making it possible to detect autism risk at younger ages than before – even in infancy.",
+    "tags": [
+      "autism",
+      "early detection",
+      "neurodivergence",
+      "mental health"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 34,
+    "title": "Autism",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/",
+    "description": "Introduces autism as a lifelong developmental difference and provides routes to information about signs, assessment, and support. Addresses recognition in children and adults, navigating diagnosis, supporting autistic children, and managing everyday adult responsibilities. Emphasizes variation in autistic experiences and individual support needs.",
+    "tags": [
+      "autism",
+      "assessment",
+      "adult autism",
+      "children",
+      "support"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 35,
+    "title": "Signs and Symptoms of Autism Spectrum Disorder",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/autism/signs-symptoms/index.html",
+    "description": "Describes autism-related differences in social communication, interaction, repetitive behavior, focused interests, and responses to changes in routines. Discusses sensory responses to sounds, textures, and other stimuli, alongside possible differences in language, learning, sleep, and emotional functioning. Explains that characteristics vary between individuals and must be considered together during assessment.",
+    "tags": [
+      "autism",
+      "signs",
+      "sensory sensitivity",
+      "communication",
+      "routines"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 36,
+    "title": "Treatment and Intervention for Autism Spectrum Disorder",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/autism/treatment/index.html",
+    "description": "Outlines approaches to supporting autistic people, including behavioral, developmental, educational, social, and psychological interventions. Discusses medication in relation to associated symptoms and the role of services in home, school, and community settings. Emphasizes individualized support, daily functioning, quality of life, and transitions into adulthood.",
+    "tags": [
+      "autism",
+      "interventions",
+      "education",
+      "transition",
+      "support"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 37,
+    "title": "Autism spectrum disorder in adults: diagnosis and management",
+    "source": "NICE",
+    "type": "webpage",
+    "url": "https://www.nice.org.uk/guidance/cg142/chapter/Recommendations",
+    "description": "Clinical recommendations for identifying, assessing, and supporting autistic adults. Discusses individualized approaches to daily living skills, social participation, leisure activities, and access to services. Addresses adapting individual or group interventions to communication preferences, abilities, interests, and support needs.",
+    "tags": [
+      "autism",
+      "adult assessment",
+      "life skills",
+      "social support",
+      "clinical guideline"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 38,
+    "title": "Clinical Screening for Autism Spectrum Disorder",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/autism/hcp/diagnosis/screening.html",
+    "description": "Explains developmental monitoring and autism screening in pediatric care. Discusses recommended screening during early childhood and the distinction between identifying potential developmental concerns and completing a diagnostic evaluation. Describes the roles of healthcare professionals, families, and community services in recognizing children who may need further assessment.",
+    "tags": [
+      "autism",
+      "screening",
+      "early identification",
+      "pediatrics",
+      "development"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 39,
+    "title": "Autism Materials and Resources",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/autism/communication-resources/",
+    "description": "Collects autism educational materials for families, educators, and healthcare professionals. Includes resources related to developmental monitoring, autism awareness, and population-level surveillance. Provides access to shareable information that can support discussions about developmental concerns, identification, and available family resources.",
+    "tags": [
+      "autism",
+      "fact sheets",
+      "families",
+      "educators",
+      "resources"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 40,
+    "title": "What is autism?",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/what-is-autism/",
+    "description": "Explains autism as a lifelong developmental difference affecting communication, social interaction, and experiences of the surrounding environment. Discusses variation in strengths, challenges, and support needs across the autism spectrum. Emphasizes that autistic people do not share a single uniform set of abilities or experiences.",
+    "tags": [
+      "autism",
+      "overview",
+      "neurodiversity"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 41,
+    "title": "Signs of autism",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/signs/",
+    "description": "Introduces signs of autism across childhood and adulthood, including differences in social communication, repetitive behavior, interests, routines, and sensory experiences. Discusses how characteristics can appear differently depending on age and individual circumstances. Provides a starting point for considering whether further assessment may be appropriate.",
+    "tags": [
+      "autism",
+      "signs",
+      "assessment"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 42,
+    "title": "Signs of autism in children",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/signs/children/",
+    "description": "Describes possible signs of autism in children, including differences in communication, social interaction, play, and responses to changes in routines. Addresses developmental patterns that caregivers may notice during everyday activities. Explains the relevance of recognizing recurring characteristics when considering professional assessment and support.",
+    "tags": [
+      "autism",
+      "children",
+      "development"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 43,
+    "title": "Signs of autism in adults",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/signs/adults/",
+    "description": "Discusses possible signs of autism in adults, including difficulties interpreting social situations, differences in communication, preference for predictable routines, and sensory sensitivities. Addresses the possibility of recognizing autistic characteristics later in life and considering a formal assessment when these experiences affect daily functioning.",
+    "tags": [
+      "autism",
+      "adults",
+      "late diagnosis"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 44,
+    "title": "Getting diagnosed with autism",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/getting-diagnosed/",
+    "description": "Introduces the process of obtaining an autism diagnosis, including seeking professional advice and accessing an assessment. Discusses referral pathways and the potential role of diagnosis in understanding individual experiences and identifying support needs. Addresses questions that may arise before and after an assessment.",
+    "tags": [
+      "autism",
+      "diagnosis",
+      "referral"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 45,
+    "title": "Autism assessments",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/getting-diagnosed/assessments/",
+    "description": "Explains what an autism assessment may involve, including discussion of developmental history, communication, behavior, and everyday functioning. Describes why professionals gather information from multiple sources rather than relying on one characteristic. Helps individuals and families understand the purpose of assessment appointments and prepare relevant information.",
+    "tags": [
+      "autism",
+      "assessment",
+      "developmental history"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 46,
+    "title": "Autism support",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/support/",
+    "description": "Introduces sources of support for autistic people and their families, including practical assistance and services addressing individual needs. Discusses navigating support following diagnosis or while exploring assessment. Addresses the importance of finding assistance suited to everyday functioning and personal circumstances.",
+    "tags": [
+      "autism",
+      "services",
+      "family"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 47,
+    "title": "Help for families of autistic people",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/support/help-for-families/",
+    "description": "Discusses the needs of families and caregivers supporting autistic people, including finding advice, practical assistance, and appropriate services. Addresses everyday caregiving responsibilities and the importance of recognizing both autistic individuals' needs and family support needs. Provides a starting point for navigating available help.",
+    "tags": [
+      "autism",
+      "caregivers",
+      "family support"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 48,
+    "title": "Other conditions that affect autistic people",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/conditions/autism/support/other-conditions/",
+    "description": "Explains that autistic people may experience additional developmental, physical, or mental health conditions. Discusses examples such as ADHD, anxiety, and sleep difficulties, and the importance of considering these separately when assessing support needs. Highlights why individual care should account for coexisting conditions rather than attributing every difficulty to autism.",
+    "tags": [
+      "autism",
+      "coexisting conditions",
+      "mental health"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 49,
+    "title": "Autism Spectrum Disorder",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd",
+    "description": "Provides a clinical overview of autism spectrum disorder, including differences in social communication, restricted interests, and repetitive behavior. Discusses variation in characteristics and support needs across development. Introduces diagnostic assessment and individualized interventions that can support communication, learning, and daily functioning.",
+    "tags": [
+      "autism",
+      "diagnosis",
+      "support"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 50,
+    "title": "Masking",
+    "source": "National Autistic Society",
+    "type": "webpage",
+    "url": "https://www.autism.org.uk/advice-and-guidance/behaviour/masking",
+    "description": "Explores autistic masking or camouflaging and the social pressures that encourage people to conceal autistic characteristics. Discusses exhaustion, isolation, low self-esteem and possible meltdowns or shutdowns after sustained masking. Describes recovery time, energy budgeting, peer connection and more accommodating school, work and public environments.",
+    "tags": [
+      "autism",
+      "masking",
+      "camouflaging",
+      "shutdowns",
+      "mental health",
+      "accommodations"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 51,
+    "title": "About Autism Spectrum Disorder",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/autism/about/index.html",
+    "description": "Introduces autism spectrum disorder and its effects on communication, interaction, behavior, and learning. Discusses the diversity of autistic experiences and differences in developmental trajectories and support needs. Provides background for understanding autism identification and the importance of appropriate developmental services.",
+    "tags": [
+      "autism",
+      "overview",
+      "development"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 52,
+    "title": "Clinical Testing and Diagnosis for Autism Spectrum Disorder",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/autism/hcp/diagnosis/index.html",
+    "description": "Explains clinical approaches to identifying and diagnosing autism, including developmental screening and comprehensive evaluation. Discusses the importance of developmental history, observed behavior, and information from caregivers or other sources. Distinguishes screening for potential concerns from the process of establishing a diagnosis.",
+    "tags": [
+      "autism",
+      "clinical assessment",
+      "diagnosis"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 53,
+    "title": "Autism Data and Research",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/autism/data-research/index.html",
+    "description": "Introduces autism surveillance and population-level research, including the collection and interpretation of prevalence data. Discusses how identification patterns can vary across populations and over time. Provides context for understanding research on autism occurrence rather than using population estimates to assess individual diagnostic likelihood.",
+    "tags": [
+      "autism",
+      "research",
+      "prevalence"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 54,
+    "title": "Living with Autism Spectrum Disorder",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/autism/living-with/index.html",
+    "description": "Discusses everyday life for autistic people and their families, including accessing services and supporting participation in home and community settings. Addresses changing needs across developmental stages and the importance of individualized assistance. Focuses on practical support and quality of life rather than a uniform approach to autism.",
+    "tags": [
+      "autism",
+      "daily living",
+      "support"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 55,
+    "title": "Autism spectrum disorder in under 19s: recognition, referral and diagnosis",
+    "source": "NICE",
+    "type": "webpage",
+    "url": "https://www.nice.org.uk/guidance/cg128",
+    "description": "Clinical guideline addressing recognition, referral, and diagnosis of autism in children and adolescents under 19. Discusses identifying developmental concerns, arranging appropriate specialist assessment, and coordinating information from families and professionals. Provides a structured framework for evaluating possible autism and considering individual circumstances.",
+    "tags": [
+      "autism",
+      "children",
+      "referral"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 56,
+    "title": "Autism spectrum disorder in under 19s: support and management",
+    "source": "NICE",
+    "type": "webpage",
+    "url": "https://www.nice.org.uk/guidance/cg170",
+    "description": "Clinical guideline covering support and management for autistic children and adolescents. Addresses communication needs, individualized care, coexisting conditions, and coordination between healthcare, education, and family environments. Emphasizes adapting support to developmental needs and everyday functioning.",
+    "tags": [
+      "autism",
+      "children",
+      "management"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 57,
+    "title": "Autistic fatigue - a guide for autistic adults",
+    "source": "National Autistic Society",
+    "type": "webpage",
+    "url": "https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults",
+    "description": "Explains autistic fatigue and burnout, including profound exhaustion, increased sensory sensitivity, meltdowns and shutdowns. Discusses contributors such as sustained masking, sensory overload, social demands and changes in routine. Describes approaches to managing energy through rest, balancing activities, reducing excessive demands and making time for authentic autistic expression.",
+    "tags": [
+      "autism",
+      "autistic burnout",
+      "fatigue",
+      "sensory overload",
+      "masking",
+      "energy accounting",
+      "recovery"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 58,
+    "title": "Sensory differences",
+    "source": "National Autistic Society",
+    "type": "webpage",
+    "url": "https://www.autism.org.uk/advice-and-guidance/topics/sensory-differences/sensory-differences/all-audiences",
+    "description": "Explores sensory processing differences in autistic people, including heightened or reduced sensitivity to sounds, light, touch, and other sensory input. Discusses how sensory environments can contribute to discomfort, overload, or difficulties participating in everyday activities. Addresses the role of environmental adjustments and accommodations in supporting individual sensory needs.",
+    "tags": [
+      "autism",
+      "sensory overload",
+      "accommodations"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 59,
+    "title": "Communication tools",
+    "source": "National Autistic Society",
+    "type": "webpage",
+    "url": "https://www.autism.org.uk/advice-and-guidance/topics/communication/communication-tools/all-audiences",
+    "description": "Discusses communication tools and approaches for autistic people with different communication preferences and abilities. Addresses alternative methods of expressing needs and making interactions more accessible. Emphasizes adapting communication support to the individual rather than assuming spoken language is the only effective way to communicate.",
+    "tags": [
+      "autism",
+      "communication",
+      "accessibility"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 60,
+    "title": "Anxiety and autism",
+    "source": "National Autistic Society",
+    "type": "webpage",
+    "url": "https://www.autism.org.uk/advice-and-guidance/topics/mental-health/anxiety/all-audiences",
+    "description": "Discusses anxiety in autistic people and how uncertainty, sensory demands, and social environments can contribute to distress. Explores the importance of recognizing anxiety as a potentially coexisting condition and considering individual triggers and support needs. Addresses adapting mental health support to autistic experiences and everyday circumstances.",
+    "tags": [
+      "autism",
+      "anxiety",
+      "mental health"
+    ],
+    "category": "Autism"
+  },
+  {
+    "id": 61,
     "title": "What is Anxiety Disorder?",
     "source": "SAMHSA",
     "type": "webpage",
     "url": "https://www.samhsa.gov/mental-health/what-is-mental-health/conditions/anxiety",
     "description": "Occasional anxiety is an expected part of life. You might feel anxious when faced with a problem at work, before taking a test, or before making an important decision. But anxiety disorders involve more than temporary worry or fear. For a person with an anxiety disorder, the anxiety does not go away and can get worse over time. The symptoms can interfere with daily activities such as job performance, schoolwork, and relationships.",
-    "tags": ["anxiety", "gad", "symptoms"]
+    "tags": [
+      "anxiety",
+      "gad",
+      "symptoms"
+    ],
+    "category": "Anxiety"
   },
   {
-  "id": 2,
-  "title": "Anxiety Disorders",
-  "source": "NIMH",
-  "type": "webpage",
-  "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
-  "description": "Information about anxiety disorders, including symptoms, risk factors, and treatment options.",
-  "tags": ["anxiety", "symptoms", "treatment"]
-},
+    "id": 62,
+    "title": "Anxiety Disorders",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+    "description": "Information about anxiety disorders, including symptoms, risk factors, and treatment options.",
+    "tags": [
+      "anxiety",
+      "symptoms",
+      "treatment"
+    ],
+    "category": "Anxiety"
+  },
   {
-    "id": 3,
+    "id": 63,
     "title": "Anxiety, Fear and Panic",
     "source": "NHS",
     "type": "webpage",
     "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/",
     "description": "Explains common physical, emotional, and behavioral symptoms of anxiety and panic attacks. Offers practical self-help suggestions, including exercise, breathing techniques, and talking to others, as well as guidance on getting professional support.",
-    "tags": ["anxiety", "fear", "panic attacks", "symptoms", "self-help", "coping strategies"]
+    "tags": [
+      "anxiety",
+      "fear",
+      "panic attacks",
+      "symptoms",
+      "self-help",
+      "coping strategies"
+    ],
+    "category": "Anxiety"
   },
   {
-    "id": 4,
+    "id": 64,
     "title": "Self-help CBT Techniques",
     "source": "NHS",
     "type": "webpage",
     "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/",
     "description": "Introduces cognitive behavioural therapy (CBT) and practical self-help techniques for managing unhelpful thoughts, worries, and fears. Includes guidance on reframing thoughts, solving problems, building healthy habits, and coping with life's challenges.",
-    "tags": ["cbt", "cognitive behavioural therapy", "negative thoughts", "anxiety", "self-help", "coping skills"]
+    "tags": [
+      "cbt",
+      "cognitive behavioural therapy",
+      "negative thoughts",
+      "anxiety",
+      "self-help",
+      "coping skills"
+    ],
+    "category": "Anxiety"
   },
   {
-    "id": 5,
+    "id": 65,
+    "title": "Generalized Anxiety Disorder: What You Need to Know",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+    "description": "Explains generalized anxiety disorder (GAD), including excessive worry, physical and emotional symptoms, risk factors, diagnosis, and treatment options such as psychotherapy and medication.",
+    "tags": [
+      "anxiety",
+      "generalized anxiety disorder",
+      "gad",
+      "symptoms",
+      "treatment"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 66,
+    "title": "Coordinated Treatment Approach Improves Anxiety Symptoms",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/news/science-updates/2010/coordinated-treatment-approach-improves-anxiety-symptoms",
+    "description": "An archived 2010 research update about a coordinated care approach for anxiety disorders in primary care settings, including the use of cognitive behavioral therapy and medication.",
+    "tags": [
+      "anxiety",
+      "research",
+      "collaborative care",
+      "cbt",
+      "treatment"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 67,
+    "title": "7 Anxiety Hacks: How to Manage Stress and Worry in the Moment",
+    "source": "MD Anderson Cancer Center",
+    "type": "webpage",
+    "url": "https://www.mdanderson.org/cancerwise/anxiety-hacks--7-tools-to-manage-stress-and-worry-in-the-moment.h00-159537378.html",
+    "description": "Presents seven practical tools for managing anxiety, stress, and worry in everyday situations, including grounding and other techniques for coping with anxious feelings.",
+    "tags": [
+      "anxiety",
+      "stress management",
+      "worry",
+      "coping strategies",
+      "grounding"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 68,
+    "title": "Identifying and Coping with Health Anxiety",
+    "source": "PTCOA",
+    "type": "webpage",
+    "url": "https://www.ptcoa.com/identifying-and-coping-with-health-anxiety",
+    "description": "Discusses health anxiety, including excessive worry about illness, common signs, and strategies for managing health-related fears and concerns.",
+    "tags": [
+      "health anxiety",
+      "illness anxiety",
+      "worry",
+      "coping skills",
+      "mental health"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 69,
+    "title": "Coping with Anxiety: Strategies to Regain Control",
+    "source": "University of Utah Health",
+    "type": "webpage",
+    "url": "https://healthcare.utah.edu/healthfeed/2025/02/coping-anxiety-strategies-regain-control",
+    "description": "Offers strategies for coping with anxiety, managing anxious thoughts, and regaining a sense of control through practical mental health techniques.",
+    "tags": [
+      "anxiety",
+      "coping strategies",
+      "stress",
+      "self-care",
+      "mental wellbeing"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 70,
+    "title": "Anxiety Management Strategies",
+    "source": "Beyond Blue",
+    "type": "webpage",
+    "url": "https://www.beyondblue.org.au/mental-health/anxiety/treatments-for-anxiety/anxiety-management-strategies",
+    "description": "Introduces practical strategies for managing anxiety, including slow breathing, progressive muscle relaxation, mindfulness, healthy lifestyle habits, challenging negative self-talk, and scheduling worry time.",
+    "tags": [
+      "anxiety",
+      "anxiety management",
+      "breathing exercises",
+      "muscle relaxation",
+      "mindfulness",
+      "self-care",
+      "coping strategies"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 71,
+    "title": "I Feel Anxious: 10 Tips for Dealing with Anxiety",
+    "source": "HelpGuide",
+    "type": "webpage",
+    "url": "https://www.helpguide.org/mental-health/anxiety/tips-for-dealing-with-anxiety",
+    "description": "Provides ten practical tips for dealing with anxiety, including identifying triggers, physical activity, grounding techniques, mindfulness, meditation, breathing exercises, reframing negative thoughts, social support, and seeking professional help.",
+    "tags": [
+      "anxiety",
+      "coping skills",
+      "grounding",
+      "mindfulness",
+      "meditation",
+      "negative thoughts",
+      "stress management"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 72,
+    "title": "Health Anxiety Self-help Guide",
+    "source": "Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",
+    "type": "webpage",
+    "url": "https://selfhelp.cntw.nhs.uk/self-help-guides/health-anxiety/print/678",
+    "description": "A self-help guide explaining health anxiety, including excessive worry about illness, repeated reassurance seeking, checking physical symptoms, and changes in behavior. Provides exercises and strategies for understanding and managing health-related worries.",
+    "tags": [
+      "health anxiety",
+      "illness anxiety",
+      "self-help",
+      "reassurance seeking",
+      "symptoms",
+      "coping strategies",
+      "nhs"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 73,
+    "title": "Managing and Treating Anxiety",
+    "source": "Better Health Channel",
+    "type": "webpage",
+    "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/anxiety-treatment-options",
+    "description": "Explains approaches to managing and treating anxiety disorders, including relaxation, breathing techniques, mindfulness, cognitive and behavioral therapy, exercise, medication, and support groups. Provides information on where to seek help.",
+    "tags": [
+      "anxiety",
+      "treatment",
+      "cognitive therapy",
+      "behavioral therapy",
+      "medication",
+      "relaxation",
+      "mental health support"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 74,
+    "title": "7 Tips for Coping with an Anxiety Disorder",
+    "source": "Mayo Clinic Health System",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=UexvVBbnetA",
+    "description": "An educational video from Mayo Clinic Health System offering seven tips for coping with an anxiety disorder. It discusses practical anxiety management strategies and lifestyle factors that may affect anxiety, including caffeine, alcohol, and drug use.",
+    "tags": [
+      "anxiety",
+      "anxiety disorder",
+      "coping strategies",
+      "anxiety management",
+      "self-help",
+      "lifestyle",
+      "caffeine"
+    ],
+    "category": "Anxiety"
+  },
+  {
+    "id": 91,
+    "title": "Depression in Women: 4 Things to Know",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/depression-in-women",
+    "description": "Provides information about depression in women, including common symptoms, contributing factors, treatment options, and ways to seek professional help.",
+    "tags": [
+      "depression",
+      "women",
+      "symptoms",
+      "treatment",
+      "mental health"
+    ],
+    "category": "Depression"
+  },
+  {
+    "id": 121,
     "title": "Mental Wellbeing Audio Guides",
     "source": "NHS",
     "type": "webpage",
     "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/mental-wellbeing-audio-guides/",
     "description": "A collection of audio guides offering self-help advice for low mood, depression, anxiety, sleep problems, low confidence, and unhelpful thinking. Includes relaxation techniques and practical suggestions for improving mental wellbeing.",
-    "tags": ["mental wellbeing", "audio guides", "anxiety", "depression", "sleep", "relaxation", "self-help"]
+    "tags": [
+      "mental wellbeing",
+      "audio guides",
+      "anxiety",
+      "depression",
+      "sleep",
+      "relaxation",
+      "self-help"
+    ],
+    "category": "Stress & Burnout"
   },
   {
-    "id": 6,
+    "id": 122,
     "title": "My Mental Health: Do I Need Help?",
     "source": "NIMH",
     "type": "webpage",
     "url": "https://www.nimh.nih.gov/health/publications/my-mental-health-do-i-need-help",
     "description": "Provides guidance on recognizing mental health symptoms and understanding when to seek professional help. Describes self-care strategies for milder symptoms and options for treatment and crisis support when symptoms are severe.",
-    "tags": ["mental health", "seeking help", "self-care", "symptoms", "professional support", "treatment"]
-  },
-  
-{
-  "id": 7,
-  "title": "Generalized Anxiety Disorder: What You Need to Know",
-  "source": "NIMH",
-  "type": "webpage",
-  "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
-  "description": "Explains generalized anxiety disorder (GAD), including excessive worry, physical and emotional symptoms, risk factors, diagnosis, and treatment options such as psychotherapy and medication.",
-  "tags": ["anxiety", "generalized anxiety disorder", "gad", "symptoms", "treatment"]
-},
-{
-  "id": 8,
-  "title": "Coordinated Treatment Approach Improves Anxiety Symptoms",
-  "source": "NIMH",
-  "type": "webpage",
-  "url": "https://www.nimh.nih.gov/news/science-updates/2010/coordinated-treatment-approach-improves-anxiety-symptoms",
-  "description": "An archived 2010 research update about a coordinated care approach for anxiety disorders in primary care settings, including the use of cognitive behavioral therapy and medication.",
-  "tags": ["anxiety", "research", "collaborative care", "cbt", "treatment"]
-},
-{
-  "id": 9,
-  "title": "Depression in Women: 4 Things to Know",
-  "source": "NIMH",
-  "type": "webpage",
-  "url": "https://www.nimh.nih.gov/health/publications/depression-in-women",
-  "description": "Provides information about depression in women, including common symptoms, contributing factors, treatment options, and ways to seek professional help.",
-  "tags": ["depression", "women", "symptoms", "treatment", "mental health"]
-},
-{
-  "id": 10,
-  "title": "7 Anxiety Hacks: How to Manage Stress and Worry in the Moment",
-  "source": "MD Anderson Cancer Center",
-  "type": "webpage",
-  "url": "https://www.mdanderson.org/cancerwise/anxiety-hacks--7-tools-to-manage-stress-and-worry-in-the-moment.h00-159537378.html",
-  "description": "Presents seven practical tools for managing anxiety, stress, and worry in everyday situations, including grounding and other techniques for coping with anxious feelings.",
-  "tags": ["anxiety", "stress management", "worry", "coping strategies", "grounding"]
-},
-{
-  "id": 11,
-  "title": "Identifying and Coping with Health Anxiety",
-  "source": "PTCOA",
-  "type": "webpage",
-  "url": "https://www.ptcoa.com/identifying-and-coping-with-health-anxiety",
-  "description": "Discusses health anxiety, including excessive worry about illness, common signs, and strategies for managing health-related fears and concerns.",
-  "tags": ["health anxiety", "illness anxiety", "worry", "coping skills", "mental health"]
-},
-{
-  "id": 12,
-  "title": "Coping with Anxiety: Strategies to Regain Control",
-  "source": "University of Utah Health",
-  "type": "webpage",
-  "url": "https://healthcare.utah.edu/healthfeed/2025/02/coping-anxiety-strategies-regain-control",
-  "description": "Offers strategies for coping with anxiety, managing anxious thoughts, and regaining a sense of control through practical mental health techniques.",
-  "tags": ["anxiety", "coping strategies", "stress", "self-care", "mental wellbeing"]
-},
-  
-{
-  "id": 13,
-  "title": "Anxiety Management Strategies",
-  "source": "Beyond Blue",
-  "type": "webpage",
-  "url": "https://www.beyondblue.org.au/mental-health/anxiety/treatments-for-anxiety/anxiety-management-strategies",
-  "description": "Introduces practical strategies for managing anxiety, including slow breathing, progressive muscle relaxation, mindfulness, healthy lifestyle habits, challenging negative self-talk, and scheduling worry time.",
-  "tags": ["anxiety", "anxiety management", "breathing exercises", "muscle relaxation", "mindfulness", "self-care", "coping strategies"]
-},
-{
-  "id": 14,
-  "title": "I Feel Anxious: 10 Tips for Dealing with Anxiety",
-  "source": "HelpGuide",
-  "type": "webpage",
-  "url": "https://www.helpguide.org/mental-health/anxiety/tips-for-dealing-with-anxiety",
-  "description": "Provides ten practical tips for dealing with anxiety, including identifying triggers, physical activity, grounding techniques, mindfulness, meditation, breathing exercises, reframing negative thoughts, social support, and seeking professional help.",
-  "tags": ["anxiety", "coping skills", "grounding", "mindfulness", "meditation", "negative thoughts", "stress management"]
-},
-{
-  "id": 15,
-  "title": "Health Anxiety Self-help Guide",
-  "source": "Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",
-  "type": "webpage",
-  "url": "https://selfhelp.cntw.nhs.uk/self-help-guides/health-anxiety/print/678",
-  "description": "A self-help guide explaining health anxiety, including excessive worry about illness, repeated reassurance seeking, checking physical symptoms, and changes in behavior. Provides exercises and strategies for understanding and managing health-related worries.",
-  "tags": ["health anxiety", "illness anxiety", "self-help", "reassurance seeking", "symptoms", "coping strategies", "nhs"]
-},
-{
-  "id": 16,
-  "title": "Managing and Treating Anxiety",
-  "source": "Better Health Channel",
-  "type": "webpage",
-  "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/anxiety-treatment-options",
-  "description": "Explains approaches to managing and treating anxiety disorders, including relaxation, breathing techniques, mindfulness, cognitive and behavioral therapy, exercise, medication, and support groups. Provides information on where to seek help.",
-  "tags": ["anxiety", "treatment", "cognitive therapy", "behavioral therapy", "medication", "relaxation", "mental health support"]
-},
-  
-{
-  "id": 17,
-  "title": "7 Tips for Coping with an Anxiety Disorder",
-  "source": "Mayo Clinic Health System",
-  "type": "video",
-  "url": "https://www.youtube.com/watch?v=UexvVBbnetA",
-  "description": "An educational video from Mayo Clinic Health System offering seven tips for coping with an anxiety disorder. It discusses practical anxiety management strategies and lifestyle factors that may affect anxiety, including caffeine, alcohol, and drug use.",
-  "tags": ["anxiety", "anxiety disorder", "coping strategies", "anxiety management", "self-help", "lifestyle", "caffeine"]
-},
-
-{
-  "id": 18,
-  "title": "ADHD and emotions",
-  "source": "Understood.org",
-  "type": "webpage",
-  "url": "https://www.understood.org/en/articles/adhd-and-emotions-what-you-need-to-know",
-  "description": "An educational article from Understood.org explaining how ADHD can affect emotions and providing strategies for managing emotional challenges.",
-  "tags": ["ADHD", "emotions", "self-help", "mental health", "coping strategies", "neurodivergence"]
-},
-
-{
-  "id": 19,
-  "title": "An ADHD diagnosis in adulthood comes with challenges and benefits",
-  "source": "American Psychological Association (APA)",
-  "type": "article",
-  "url": "https://www.apa.org/monitor/2023/03/adult-adhd-diagnosis",
-  "description": "For adults, undiagnosed ADHD symptoms can lead to chronic stress and low self-esteem.",
-  "tags": ["ADHD", "late diagnosis", "ADHD in adulthood", "mental health", "self-esteem", "neurodivergence"]
-},
-
-{
-  "id": 20,
-  "title": "Emotional dysregulation is part of ADHD. See how psychologists are helping",
-  "source": "American Psychological Association (APA)",
-  "type": "article",
-  "url": "https://www.apa.org/monitor/2024/04/adhd-managing-emotion-dysregulation",
-  "description": "By understanding the science of ADHD and emotion dysregulation, psychologists can offer better support",
-  "tags": ["ADHD", "emotions", "ADHD in kids", "expert-led help", "neurodivergence", "ADHD in childhood"]
-},
-
-{
-  "id": 21,
-  "title": "Overthinking everything? How to break free from \"analysis paralysis\"",
-  "source": "Understood.org",
-  "type": "webpage",
-  "url": "https://www.understood.org/en/blog/overthinking-everything-how-to-break-free-from-analysis-paralysis",
-  "description": "You can't simply think your way out of overthinking, especially when your brain feels frozen. What helps is building your toolkit before you need it.",
-  "tags": ["ADHD", "overthinking", "analysis paralysis", "ADHD in women", "neurodivergence"]
-},
-
-{
-  "id": 22,
-  "title": "Complexity of ADHD With Comorbid Disorders",
-  "source": "American Psychological Association (APA)",
-  "type": "video",
-  "url": "https://www.apa.org/education-career/training/promotions/pearson-comorbid-disorders",
-  "description": "This webinar will describe various types of comorbid disorders often associated with ADHD and will include ways psychologists can take comorbid disorders into account in assessment and treatment of clients with ADHD.  ",
-  "tags": ["ADHD", "comorbidities", "executive function", "webinar", "neurodivergence", "executive dysfunction"]
-},
-
-{
-  "id": 23,
-  "title": "How to navigate adulthood on the autism spectrum",
-  "source": "American Psychological Association (APA)",
-  "type": "article",
-  "url": "https://www.apa.org/monitor/2023/11/adults-autism-spectrum",
-  "description": "A dearth of research on, and services for, autistic adults compounds social and emotional challenges",
-  "tags": ["Autism", "masking", "stress", "comorbities", "neurodivergence"]
-},
-
-{
-  "id": 24,
-  "title": "Helping people with autism reach their full potential",
-  "source": "American Psychological Association (APA)",
-  "type": "article",
-  "url": "https://www.apa.org/monitor/2020/07/autism-potential",
-  "description": "Psychologists are working from many angles to enhance the lives of people with autism, including helping them navigate social and emotional challenges, and supporting their mental health.",
-  "tags": ["Autism", "Autism in infancy", "ABA", "Autism and life transitions", "neurodivergence"]
-},
-
-{
-  "id": 25,
-  "title": "Your Kid Isn't Lazy. Their Brain Is Wired for Momentum. | Dr. Alex Reed on ADHD in the Teen Years",
-  "source": "Good Inside",
-  "type": "video",
-  "url": "https://www.youtube.com/watch?v=VOLnQFrmKBU",
-  "description": "Middle school strips away the training wheels. Elementary school's one teacher becomes six. The hand-holding disappears. For a kid with ADHD, that's when a lot of quiet fear starts, both theirs and their parents'.",
-  "tags": ["ADHD", "parenting", "ADHD in teens", "neurodivergence"]
-},
-
-{
-  "id": 26,
-  "title": "The Overlap Between ADHD, Neurodivergence, and Deeply Feeling Kids",
-  "source": "Good Inside",
-  "type": "podcast",
-  "url": "https://www.youtube.com/watch?v=5qml55wGFxc",
-  "description": "Where ADHD, neurodivergence, and the \"deeply feeling kid\" temperament overlap - and what that means for how you parent your child.",
-  "tags": ["ADHD", "parenting", "ADHD in kids", "neurodivergence", "ADHD in childhood"]
-},
-
-{
-  "id": 27,
-  "title": "ADHD Beyond the Label with Penn and Kim Holderness",
-  "source": "Good Inside",
-  "type": "video",
-  "url": "https://www.youtube.com/watch?v=Ig8h0XD45mA",
-  "description": "ADHD isn't about deficits; it's about difference. Dr. Becky talks with Kim and Penn Holderness about emotional intensity, Deeply Feeling Kids, and why connection matters more than correction.",
-  "tags": ["ADHD", "parenting", "neurodivergence"]
-},
-
-{
-  "id": 28,
-  "title": "@TheOTButterfly on Parenting Neurodivergent Kids",
-  "source": "Good Inside",
-  "type": "podcast",
-  "url": "https://www.youtube.com/watch?v=evPwe1sEh6k",
-  "description": "Parenting neurodivergent kids, whose brains process the world in unique ways, and offer practical strategies to support their needs",
-  "tags": ["ADHD", "parenting", "neurodivergence", "sensory processing", "occupational therapy"]
-},
-
-{
-  "id": 29,
-  "title": "18 Hidden Signs of Adult ADHD Most People Miss | Dr. Judy Ho",
-  "source": "MedCircle",
-  "type": "video",
-  "url": "https://www.youtube.com/watch?v=lXA8yNwnIg4",
-  "description": "Clinical psychologist Dr. Judy Ho breaks down 18 of the most commonly missed signs of adult ADHD, from subtle inattentive traits to hidden hyperactive and impulsive patterns that hide in plain sight.",
-  "tags": ["ADHD", "ADHD in adulthood", "neurodivergence", "executive function", "executive dysfunction"]
-},
-
-{
-  "id": 30,
-  "title": "ADHD or Anxiety?",
-  "source": "MedCircle",
-  "type": "video",
-  "url": "https://www.youtube.com/watch?v=yJM_GeKdZ6c",
-  "description": "According to dual board-certified psychiatrist Dr. Kristy Lamb, \"when we are anxious, ADHD symptoms can be worse.\" Kyle Kittleson and Dr. Kristy Lamb break down the differences between ADHD and anxiety.",
-  "tags": ["ADHD", "anxiety", "neurodivergence", "mental health"]
-},
-
-{
-  "id": 31,
-  "title": "Early detection could change autism diagnosis, with Geraldine Dawson, PhD",
-  "source": "American Psychological Association (APA)",
-  "type": "video",
-  "url": "https://www.youtube.com/watch?v=OClhxor5oNE",
-  "description": "About one in 36 children in the U.S. has been diagnosed with autism spectrum disorder. Geraldine Dawson, PhD, of Duke University, discusses why the number of diagnoses has risen so steeply in recent years, why it’s more common in boys than girls, and how research using artificial intelligence and brain biomarkers is making it possible to detect autism risk at younger ages than before – even in infancy.",
-  "tags": ["autism", "early detection", "neurodivergence", "mental health"]
-}
-
+    "tags": [
+      "mental health",
+      "seeking help",
+      "self-care",
+      "symptoms",
+      "professional support",
+      "treatment"
+    ],
+    "category": "Stress & Burnout"
+  }
 ]
+
+
+
+
