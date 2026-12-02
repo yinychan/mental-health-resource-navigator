@@ -5,7 +5,7 @@
 ### Preprocess
 #### Required packages
 Run: 
-```pip install requests beautifulsoup4 huggingface_hub```
+```pip install requests beautifulsoup4 ollama```
 
 Beautiful Soup for scraping webpages (https://beautiful-soup-4.readthedocs.io/en/latest/)
 
