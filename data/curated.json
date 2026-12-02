@@ -20,7 +20,7 @@
     "id": 2,
     "title": "An ADHD diagnosis in adulthood comes with challenges and benefits",
     "source": "American Psychological Association (APA)",
-    "type": "article",
+    "type": "webpage",
     "url": "https://www.apa.org/monitor/2023/03/adult-adhd-diagnosis",
     "description": "For adults, undiagnosed ADHD symptoms can lead to chronic stress and low self-esteem.",
     "tags": [
@@ -37,7 +37,7 @@
     "id": 3,
     "title": "Emotional dysregulation is part of ADHD. See how psychologists are helping",
     "source": "American Psychological Association (APA)",
-    "type": "article",
+    "type": "webpage",
     "url": "https://www.apa.org/monitor/2024/04/adhd-managing-emotion-dysregulation",
     "description": "By understanding the science of ADHD and emotion dysregulation, psychologists can offer better support",
     "tags": [
@@ -107,7 +107,7 @@
     "id": 7,
     "title": "The Overlap Between ADHD, Neurodivergence, and Deeply Feeling Kids",
     "source": "Good Inside",
-    "type": "podcast",
+    "type": "video",
     "url": "https://www.youtube.com/watch?v=5qml55wGFxc",
     "description": "Where ADHD, neurodivergence, and the \"deeply feeling kid\" temperament overlap - and what that means for how you parent your child.",
     "tags": [
@@ -137,7 +137,7 @@
     "id": 9,
     "title": "@TheOTButterfly on Parenting Neurodivergent Kids",
     "source": "Good Inside",
-    "type": "podcast",
+    "type": "video",
     "url": "https://www.youtube.com/watch?v=evPwe1sEh6k",
     "description": "Parenting neurodivergent kids, whose brains process the world in unique ways, and offer practical strategies to support their needs",
     "tags": [
@@ -473,7 +473,7 @@
     "id": 31,
     "title": "How to navigate adulthood on the autism spectrum",
     "source": "American Psychological Association (APA)",
-    "type": "article",
+    "type": "webpage",
     "url": "https://www.apa.org/monitor/2023/11/adults-autism-spectrum",
     "description": "Examines the experiences of autistic adults and the shortage of research and services available beyond childhood. Discusses social and emotional challenges, masking autistic characteristics, stress, and co-occurring mental health concerns. Highlights the need for adult-focused services and support that recognizes individual needs during life transitions and everyday participation.",
     "tags": [
@@ -489,7 +489,7 @@
     "id": 32,
     "title": "Helping people with autism reach their full potential",
     "source": "American Psychological Association (APA)",
-    "type": "article",
+    "type": "webpage",
     "url": "https://www.apa.org/monitor/2020/07/autism-potential",
     "description": "Explores How psychologists are working from many angles to enhance the lives of people with autism, including helping them navigate social and emotional challenges, and supporting their mental health.",
     "tags": [
@@ -1146,7 +1146,7 @@
     "category": "Anxiety"
   },
   {
-    "id": 91,
+    "id": 75,
     "title": "Depression in Women: 4 Things to Know",
     "source": "NIMH",
     "type": "webpage",
@@ -1162,7 +1162,7 @@
     "category": "Depression"
   },
   {
-    "id": 121,
+    "id": 76,
     "title": "Mental Wellbeing Audio Guides",
     "source": "NHS",
     "type": "webpage",
@@ -1180,7 +1180,7 @@
     "category": "Stress & Burnout"
   },
   {
-    "id": 122,
+    "id": 77,
     "title": "My Mental Health: Do I Need Help?",
     "source": "NIMH",
     "type": "webpage",
