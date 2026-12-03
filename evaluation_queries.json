@@ -1,43 +1,102 @@
-
 [
   {
     "id": 1,
-    "query": "How can I manage anxiety?"
+    "query": "I keep forgetting deadlines and struggle to finish tasks. What can help me?"
   },
   {
     "id": 2,
-    "query": "What are the symptoms of depression?"
+    "query": "What are the common signs of ADHD in adults?"
   },
   {
     "id": 3,
-    "query": "How can I cope with stress at work?"
+    "query": "My child has trouble sitting still and paying attention in class. How can I support them?"
   },
   {
     "id": 4,
-    "query": "What can I do if I have trouble sleeping?"
+    "query": "How can I manage strong emotions and frustration when I have ADHD?"
   },
   {
     "id": 5,
-    "query": "How can I deal with panic attacks?"
+    "query": "What strategies can help adults with ADHD stay organized at work?"
   },
   {
     "id": 6,
-    "query": "What are the signs of PTSD?"
+    "query": "I feel overwhelmed by loud noises and bright lights. How can I manage sensory overload?"
   },
   {
     "id": 7,
-    "query": "When should I seek professional mental health help?"
+    "query": "What are the signs of autism in adults who were not diagnosed as children?"
   },
   {
     "id": 8,
-    "query": "How can I manage negative thoughts?"
+    "query": "How can parents support an autistic child with communication difficulties?"
   },
   {
     "id": 9,
-    "query": "What are the treatments for anxiety disorders?"
+    "query": "I feel exhausted after trying to hide my autistic traits around other people. What can help?"
   },
   {
     "id": 10,
-    "query": "How can I cope with loneliness?"
+    "query": "What should I expect during an autism assessment?"
+  },
+  {
+    "id": 11,
+    "query": "I constantly worry about things that might go wrong, even when there is no immediate problem. How can I manage this?"
+  },
+  {
+    "id": 12,
+    "query": "How can I deal with panic attacks?"
+  },
+  {
+    "id": 13,
+    "query": "I feel nervous talking to unfamiliar people because I am afraid they will judge me. What can I do?"
+  },
+  {
+    "id": 14,
+    "query": "What are the available treatments for anxiety disorders?"
+  },
+  {
+    "id": 15,
+    "query": "How can I stop worrying that every physical symptom means I have a serious illness?"
+  },
+  {
+    "id": 16,
+    "query": "I have lost interest in things I used to enjoy and feel tired most of the time. What could help me?"
+  },
+  {
+    "id": 17,
+    "query": "What are the common symptoms of depression?"
+  },
+  {
+    "id": 18,
+    "query": "How can I support a friend or family member who is experiencing depression?"
+  },
+  {
+    "id": 19,
+    "query": "Why do I feel more depressed and have less energy during the winter?"
+  },
+  {
+    "id": 20,
+    "query": "What treatment and self-help options are available for depression?"
+  },
+  {
+    "id": 21,
+    "query": "I feel emotionally exhausted and no longer motivated at work. How can I recover?"
+  },
+  {
+    "id": 22,
+    "query": "How can I manage stress from exams and university deadlines?"
+  },
+  {
+    "id": 23,
+    "query": "What are some quick relaxation techniques when I feel overwhelmed?"
+  },
+  {
+    "id": 24,
+    "query": "I cannot fall asleep because I keep thinking about my responsibilities. What can help?"
+  },
+  {
+    "id": 25,
+    "query": "How can I manage stress and exhaustion while caring for a family member?"
   }
 ]
