@@ -1147,6 +1147,166 @@
   },
   {
     "id": 75,
+    "title": "Anxiety disorders - WHO",
+    "source": "WHO",
+    "type": "webpage",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+    "description": "Provides an overview of anxiety disorders, including common symptoms, different types of anxiety, contributing factors, and available treatments. Discusses the impact of anxiety on daily functioning and the importance of prevention, self-care, and access to mental health services.",
+    "tags": ["anxiety", "anxiety disorders", "symptoms", "risk factors", "treatment", "prevention", "self-care"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 76,
+    "title": "Panic Disorder: What You Need to Know",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms",
+    "description": "Explains panic disorder and recurrent unexpected panic attacks, including physical symptoms such as rapid heartbeat, trembling, and dizziness. Discusses fear of future attacks, avoidance behavior, contributing factors, and treatment options that can help people manage symptoms.",
+    "tags": ["anxiety", "panic disorder", "panic attacks", "rapid heartbeat", "avoidance", "symptoms", "treatment"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 77,
+    "title": "Social Anxiety Disorder: What You Need to Know",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+    "description": "Explains social anxiety disorder and persistent fear of being judged or embarrassed in social situations. Discusses difficulties with public speaking, meeting unfamiliar people, classroom participation, and everyday interactions, along with symptoms and professional treatment options.",
+    "tags": ["anxiety", "social anxiety", "fear of judgment", "public speaking", "social interaction", "avoidance", "treatment"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 78,
+    "title": "Generalised anxiety disorder (GAD)",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/",
+    "description": "Describes generalized anxiety disorder in adults, including persistent and difficult-to-control worries about different aspects of life. Explains associated symptoms such as restlessness, fatigue, muscle tension, sleep difficulties, and problems concentrating. Provides information about assessment, treatment, and self-help.",
+    "tags": ["anxiety", "generalized anxiety disorder", "gad", "excessive worry", "restlessness", "sleep problems", "treatment"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 79,
+    "title": "Panic disorder",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+    "description": "Describes the emotional and physical symptoms of panic attacks, including sudden fear, sweating, dizziness, breathing difficulties, and a racing heartbeat. Explains how worrying about future attacks can lead to avoidance and discusses treatment and strategies for managing panic disorder.",
+    "tags": ["anxiety", "panic disorder", "panic attacks", "physical symptoms", "fear", "avoidance", "coping strategies"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 80,
+    "title": "Social anxiety (social phobia)",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/social-anxiety/",
+    "description": "Explains persistent anxiety in social situations and how it may affect confidence, relationships, education, and employment. Discusses worries about conversations, meeting strangers, embarrassment, and being observed by others. Offers self-help suggestions and information about professional treatment.",
+    "tags": ["anxiety", "social anxiety", "social phobia", "embarrassment", "self-confidence", "relationships", "self-help"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 81,
+    "title": "Phobias",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/phobias/",
+    "description": "Introduces phobias as anxiety conditions associated with particular objects or situations, such as animals, heights, flying, and enclosed spaces. Describes physical and emotional symptoms, different types of phobias, and ways to obtain appropriate support and treatment.",
+    "tags": ["anxiety", "phobias", "specific phobias", "fear", "avoidance", "symptoms", "treatment"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 82,
+    "title": "Agoraphobia",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/agoraphobia/",
+    "description": "Explains anxiety related to situations where a person fears that escaping or obtaining help may be difficult. Discusses fear of crowded places, public transportation, shops, and traveling away from home. Describes associated panic symptoms, avoidance behavior, and treatment options.",
+    "tags": ["anxiety", "agoraphobia", "crowded places", "public transportation", "panic attacks", "avoidance", "treatment"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 83,
+    "title": "Anxiety disorders in children",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-disorders-in-children/",
+    "description": "Describes anxiety in children and adolescents, including excessive worrying, irritability, concentration difficulties, sleep disturbances, and physical complaints. Explains how persistent anxiety may interfere with school, family life, and friendships, and provides guidance for parents seeking appropriate support.",
+    "tags": ["anxiety", "children", "adolescents", "school anxiety", "parenting", "symptoms", "professional support"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 84,
+    "title": "Tackling your worries",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-worries/",
+    "description": "Introduces practical cognitive behavioral strategies for managing overwhelming worries. Explains how writing down concerns, scheduling dedicated worry time, identifying possible solutions, and distinguishing manageable problems from uncertain future events may help reduce persistent anxious thinking.",
+    "tags": ["anxiety", "excessive worry", "worry time", "cbt", "problem solving", "overthinking", "self-help"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 85,
+    "title": "Reframing unhelpful thoughts",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts/",
+    "description": "Introduces cognitive behavioral techniques for recognizing and reconsidering unhelpful thoughts. Encourages readers to examine evidence supporting anxious beliefs, consider alternative explanations, and develop more balanced perspectives when facing difficult or uncertain situations.",
+    "tags": ["anxiety", "negative thoughts", "cognitive distortions", "cognitive reframing", "cbt", "overthinking", "coping skills"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 86,
+    "title": "Anxiety disorders - Symptoms and causes",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/diseases-conditions/anxiety/symptoms-causes/syc-20350961",
+    "description": "Describes different anxiety disorders and their emotional, physical, and behavioral symptoms. Discusses excessive fear, persistent worry, concentration problems, sleep disturbances, and avoidance. Explains possible causes, risk factors, complications, and circumstances in which professional assessment may be appropriate.",
+    "tags": ["anxiety", "anxiety disorders", "symptoms", "causes", "risk factors", "physical symptoms", "help seeking"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 87,
+    "title": "Anxiety disorders - Diagnosis and treatment",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/diseases-conditions/anxiety/diagnosis-treatment/drc-20350967",
+    "description": "Explains how healthcare professionals evaluate anxiety disorders and consider other conditions that may contribute to symptoms. Discusses treatment approaches including psychotherapy, cognitive behavioral therapy, exposure therapy, and medication, alongside lifestyle habits that may support symptom management.",
+    "tags": ["anxiety", "diagnosis", "treatment", "psychotherapy", "cbt", "exposure therapy", "medication"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 88,
+    "title": "Separation anxiety disorder - Symptoms and causes",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/diseases-conditions/separation-anxiety-disorder/symptoms-causes/syc-20377455",
+    "description": "Explains separation anxiety disorder and distinguishes it from typical developmental anxiety in young children. Discusses persistent distress about being away from caregivers or loved ones, difficulties attending school or leaving home, possible contributing factors, and the importance of professional support.",
+    "tags": ["anxiety", "separation anxiety", "children", "attachment", "school avoidance", "symptoms", "risk factors"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 89,
+    "title": "Overcoming Social Anxiety Disorder",
+    "source": "HelpGuide",
+    "type": "webpage",
+    "url": "https://www.helpguide.org/mental-health/anxiety/social-anxiety-disorder",
+    "description": "Explores social anxiety symptoms and practical strategies for managing fear of social interactions. Discusses identifying and challenging negative beliefs, reducing excessive self-focused attention, developing social confidence, and gradually approaching situations that have been avoided because of anxiety.",
+    "tags": ["anxiety", "social anxiety", "negative thoughts", "social confidence", "fear of judgment", "coping strategies", "self-help"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 90,
+    "title": "Phobias and Irrational Fears",
+    "source": "HelpGuide",
+    "type": "webpage",
+    "url": "https://www.helpguide.org/mental-health/anxiety/phobias-and-irrational-fears",
+    "description": "Describes how phobias differ from ordinary fears and how avoidance may interfere with everyday activities. Discusses common types of phobias, associated symptoms, relaxation strategies, challenging fearful thoughts, and gradual exposure to feared situations in a controlled manner.",
+    "tags": ["anxiety", "phobias", "irrational fears", "avoidance", "exposure therapy", "relaxation", "coping skills"],
+    "category": "Anxiety"
+  },
+  {
+    "id": 91,
     "title": "Depression in Women: 4 Things to Know",
     "source": "NIMH",
     "type": "webpage",
@@ -1162,7 +1322,297 @@
     "category": "Depression"
   },
   {
-    "id": 76,
+    "id": 92,
+    "title": "Depressive disorder (depression)",
+    "source": "WHO",
+    "type": "webpage",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/depression",
+    "description": "A fact sheet explaining depressive disorders, common symptoms, contributing factors, prevention, and available treatments. It also discusses self-care and the importance of accessing appropriate mental health services.",
+    "tags": ["depression", "symptoms", "risk factors", "treatment", "self-care", "prevention"],
+    "category": "Depression"
+  },
+  {
+    "id": 93,
+    "title": "Depression",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/depression",
+    "description": "An educational guide covering different forms of depression, signs and symptoms, risk factors, diagnosis, and treatment. It also explains how people experiencing depression and their loved ones can seek professional support.",
+    "tags": ["depression", "symptoms", "diagnosis", "treatment", "mental health", "help seeking"],
+    "category": "Depression"
+  },
+  {
+    "id": 94,
+    "title": "Teen Depression: More Than Just Moodiness",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/teen-depression",
+    "description": "Explains how depression may affect teenagers, including persistent sadness, difficulty concentrating, and losing interest in enjoyable activities. It encourages young people to speak with trusted adults and seek appropriate mental health support.",
+    "tags": ["depression", "teenagers", "low mood", "concentration", "loss of interest", "help seeking"],
+    "category": "Depression"
+  },
+  {
+    "id": 95,
+    "title": "Seasonal Affective Disorder",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder",
+    "description": "Describes depression that follows a seasonal pattern, including changes in mood, sleep, and energy. The guide discusses possible causes, diagnosis, and treatment options for winter-pattern and summer-pattern seasonal affective disorder.",
+    "tags": ["depression", "seasonal affective disorder", "winter depression", "sleep", "fatigue", "treatment"],
+    "category": "Depression"
+  },
+  {
+    "id": 96,
+    "title": "Perinatal Depression",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/perinatal-depression",
+    "description": "Explains depression during pregnancy and after childbirth, distinguishing it from short-term mood changes following birth. It covers symptoms, contributing factors, treatment options, and ways family members can help someone obtain support.",
+    "tags": ["depression", "perinatal depression", "pregnancy", "postpartum", "symptoms", "family support"],
+    "category": "Depression"
+  },
+  {
+    "id": 97,
+    "title": "Symptoms - Depression in adults",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+    "description": "Describes psychological, physical, and social symptoms of adult depression, including persistent low mood, loss of enjoyment, fatigue, and changes in sleep. It explains how symptoms can affect daily activities and relationships.",
+    "tags": ["depression", "symptoms", "low mood", "loss of interest", "fatigue", "sleep problems"],
+    "category": "Depression"
+  },
+  {
+    "id": 98,
+    "title": "Causes - Depression in adults",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/causes/",
+    "description": "Explores factors that may contribute to depression, including stressful life events, family history, loneliness, and physical health conditions. It helps readers understand why depression may develop through a combination of circumstances rather than one single cause.",
+    "tags": ["depression", "causes", "risk factors", "life events", "loneliness", "physical health"],
+    "category": "Depression"
+  },
+  {
+    "id": 99,
+    "title": "Diagnosis - Depression in adults",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/diagnosis/",
+    "description": "Explains how a healthcare professional assesses possible depression through questions about symptoms, medical history, lifestyle, and recent experiences. It also describes how other medical conditions with similar symptoms may be ruled out.",
+    "tags": ["depression", "diagnosis", "assessment", "healthcare provider", "symptoms", "medical history"],
+    "category": "Depression"
+  },
+  {
+    "id": 100,
+    "title": "Treatment - Depression in adults",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/",
+    "description": "Outlines treatment options for adult depression, including guided self-help, psychological therapies, antidepressants, and specialist care. It explains how treatment approaches can vary depending on symptom severity and individual circumstances.",
+    "tags": ["depression", "treatment", "psychotherapy", "cbt", "antidepressants", "self-help"],
+    "category": "Depression"
+  },
+  {
+    "id": 101,
+    "title": "Living with - Depression in adults",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/living-with/",
+    "description": "Offers information about managing everyday life with depression, including exercise, healthy routines, support groups, and talking therapies. It also addresses bereavement and the challenges of caring for someone experiencing depression.",
+    "tags": ["depression", "daily living", "coping strategies", "exercise", "support groups", "bereavement"],
+    "category": "Depression"
+  },
+  {
+    "id": 102,
+    "title": "Get help with low mood, sadness or depression",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/",
+    "description": "Explains the differences between temporary low mood and symptoms that may indicate depression. It provides practical self-help suggestions and guidance on when and where to seek medical help if sadness persists or affects daily life.",
+    "tags": ["depression", "sadness", "low mood", "self-help", "sleep", "help seeking"],
+    "category": "Depression"
+  },
+  {
+    "id": 103,
+    "title": "How to help someone with depression",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/advice-for-life-situations-and-events/how-to-help-someone-with-depression/",
+    "description": "Provides guidance for friends and family on recognizing possible depression, listening without judgment, encouraging professional help, and finding support services. It also emphasizes looking after the wellbeing of the person providing support.",
+    "tags": ["depression", "family support", "friends", "listening", "caregiving", "support services"],
+    "category": "Depression"
+  },
+  {
+    "id": 104,
+    "title": "How to cope with depression",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/self-help/tips-and-support/cope-with-depression/",
+    "description": "Offers practical suggestions for coping with depression, including staying connected with others, maintaining routines, exercising, and seeking appropriate help. It focuses on manageable everyday actions for people experiencing low mood.",
+    "tags": ["depression", "coping strategies", "self-help", "exercise", "daily routine", "social support"],
+    "category": "Depression"
+  },
+  {
+    "id": 105,
+    "title": "Depression (major depressive disorder) - Symptoms and causes",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/diseases-conditions/depression/symptoms-causes/syc-20356007",
+    "description": "Describes major depressive disorder, its emotional and physical symptoms, possible causes, risk factors, and complications. It discusses how depression can interfere with school, work, relationships, and other everyday activities.",
+    "tags": ["depression", "major depressive disorder", "symptoms", "causes", "risk factors", "daily functioning"],
+    "category": "Depression"
+  },
+  {
+    "id": 106,
+    "title": "Depression (major depressive disorder) - Diagnosis and treatment",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/diseases-conditions/depression/diagnosis-treatment/drc-20356013",
+    "description": "Explains how depression is evaluated and describes treatment approaches, including psychotherapy, medication, and other interventions. It also covers coping skills, ongoing care, and ways family members can support recovery.",
+    "tags": ["depression", "diagnosis", "psychotherapy", "medication", "treatment", "recovery"],
+    "category": "Depression"
+  },
+  {
+    "id": 107,
+    "title": "Teen depression - Diagnosis and treatment",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/diseases-conditions/teen-depression/diagnosis-treatment/drc-20350991",
+    "description": "Discusses clinical evaluation and treatment for depression in adolescents, including psychological assessments, therapy, and medication. It explains how healthcare providers distinguish teen depression from other conditions that may produce similar symptoms.",
+    "tags": ["depression", "teenagers", "diagnosis", "treatment", "psychotherapy", "adolescents"],
+    "category": "Depression"
+  },
+  {
+    "id": 108,
+    "title": "Persistent depressive disorder",
+    "source": "MedlinePlus",
+    "type": "webpage",
+    "url": "https://medlineplus.gov/ency/article/000918.htm",
+    "description": "Explains persistent depressive disorder, also known as dysthymia, including its symptoms, causes, diagnosis, and treatment. It discusses how long-term depression can affect energy, sleep, concentration, and self-esteem.",
+    "tags": ["depression", "persistent depressive disorder", "dysthymia", "chronic low mood", "symptoms", "treatment"],
+    "category": "Depression"
+  },
+  {
+    "id": 109,
+    "title": "Depression: Supporting a family member or friend",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/diseases-conditions/depression/in-depth/depression/art-20045943",
+    "description": "Offers advice on supporting a loved one with depression, recognizing warning signs, encouraging treatment, and providing practical assistance. It explains the importance of patience, understanding, and maintaining personal wellbeing while helping others.",
+    "tags": ["depression", "family support", "friends", "caregiving", "warning signs", "help seeking"],
+    "category": "Depression"
+  },
+  {
+    "id": 110,
+    "title": "What is Depression?",
+    "source": "SAMHSA",
+    "type": "webpage",
+    "url": "https://www.samhsa.gov/mental-health/what-is-mental-health/conditions/depression",
+    "description": "Provides an overview of depression as a mental health condition, including common signs, symptoms, and available treatments. It directs readers toward resources that can help them understand depression and obtain professional assistance.",
+    "tags": ["depression", "mental health", "symptoms", "treatment", "recovery", "support services"],
+    "category": "Depression"
+  },
+  {
+    "id": 111,
+    "title": "Depression Screening",
+    "source": "MedlinePlus",
+    "type": "webpage",
+    "url": "https://www.medlineplus.gov/lab-tests/depression-screening/",
+    "description": "Explains how depression screening is used to identify possible symptoms of depression. It describes why screening is important, what to expect during an assessment, and how healthcare providers may use the results to guide further evaluation and treatment.",
+    "tags": ["depression", "screening", "assessment", "diagnosis", "early detection", "mental health"],
+    "category": "Depression"
+  },
+  {
+    "id": 112,
+    "title": "Recognizing teen depression",
+    "source": "MedlinePlus",
+    "type": "webpage",
+    "url": "https://www.medlineplus.gov/ency/patientinstructions/000648.htm",
+    "description": "Helps parents and caregivers recognize signs of depression in teenagers, including emotional and behavioral changes. It describes how healthcare providers assess symptoms and consider other physical or mental health conditions.",
+    "tags": ["depression", "teenagers", "parents", "behavior changes", "symptoms", "assessment"],
+    "category": "Depression"
+  },
+  {
+    "id": 113,
+    "title": "Depression in older adults",
+    "source": "MedlinePlus",
+    "type": "webpage",
+    "url": "https://medlineplus.gov/ency/article/001521.htm",
+    "description": "Discusses depression in later life, including symptoms that may be mistaken for other age-related health conditions. It describes assessment and treatment approaches, such as psychological therapy and medication, and emphasizes that depression can improve with care.",
+    "tags": ["depression", "older adults", "symptoms", "diagnosis", "treatment", "aging"],
+    "category": "Depression"
+  },
+  {
+    "id": 114,
+    "title": "Exercise for depression",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/exercise-for-depression/",
+    "description": "Explains how regular physical activity may help improve mood and manage depression. It provides practical suggestions for getting started with exercise and describes how healthcare professionals may recommend exercise alongside other treatment options.",
+    "tags": ["depression", "exercise", "physical activity", "self-help", "coping strategies", "treatment"],
+    "category": "Depression"
+  },
+  {
+    "id": 115,
+    "title": "How to Deal with Depression: Strategies that Work",
+    "source": "HelpGuide",
+    "type": "webpage",
+    "url": "https://www.helpguide.org/mental-health/depression/coping-with-depression",
+    "description": "Offers practical coping strategies for depression, including maintaining social connections, participating in enjoyable activities, and developing supportive habits. It focuses on small, manageable steps that can complement professional mental health care.",
+    "tags": ["depression", "coping strategies", "self-help", "social support", "daily activities", "recovery"],
+    "category": "Depression"
+  },
+  {
+    "id": 116,
+    "title": "Signs and symptoms of depression",
+    "source": "Beyond Blue",
+    "type": "webpage",
+    "url": "https://www.beyondblue.org.au/mental-health/depression/signs-and-symptoms",
+    "description": "An educational resource focused on identifying the signs and symptoms of depression. It helps readers recognize changes associated with depression and better understand when their experiences may warrant further mental health support.",
+    "tags": ["depression", "signs", "symptoms", "low mood", "mental health", "help seeking"],
+    "category": "Depression"
+  },
+  {
+    "id": 117,
+    "title": "Treatments for depression",
+    "source": "Beyond Blue",
+    "type": "webpage",
+    "url": "https://www.beyondblue.org.au/mental-health/depression/treatments-for-depression",
+    "description": "Provides information about treatment and support options for depression. It emphasizes working with a mental health professional to identify an approach that fits individual needs and supports recovery.",
+    "tags": ["depression", "treatment", "mental health professional", "recovery", "support", "care planning"],
+    "category": "Depression"
+  },
+  {
+    "id": 118,
+    "title": "Sadness & Depression",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/emotional-well-being/managing-difficult-emotions/sadness-depression.html",
+    "description": "Explains sadness and depression in the context of emotional wellbeing, including when persistent symptoms may interfere with daily activities. It encourages readers to recognize significant distress and contact a healthcare provider when appropriate.",
+    "tags": ["depression", "sadness", "emotional wellbeing", "symptoms", "daily functioning", "help seeking"],
+    "category": "Depression"
+  },
+  {
+    "id": 119,
+    "title": "Depression in children and young people",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/children-depressed-signs/",
+    "description": "Provides advice for parents about recognizing depression in children and adolescents, including behavioral changes and difficulties at school. It explains how families can seek help from healthcare professionals and specialist youth mental health services.",
+    "tags": ["depression", "children", "adolescents", "parents", "school difficulties", "help seeking"],
+    "category": "Depression"
+  },
+  {
+    "id": 120,
+    "title": "Postpartum depression - Symptoms and causes",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/diseases-conditions/postpartum-depression/symptoms-causes/syc-20376617",
+    "description": "Explains postpartum depression, its symptoms, possible contributing factors, and when to seek professional help after childbirth. It discusses how mood changes can affect new parents and distinguishes postpartum depression from temporary baby blues.",
+    "tags": ["depression", "postpartum depression", "new parents", "childbirth", "symptoms", "risk factors"],
+    "category": "Depression"
+  },
+  {
+    "id": 121,
     "title": "Mental Wellbeing Audio Guides",
     "source": "NHS",
     "type": "webpage",
@@ -1180,7 +1630,7 @@
     "category": "Stress & Burnout"
   },
   {
-    "id": 77,
+    "id": 122,
     "title": "My Mental Health: Do I Need Help?",
     "source": "NIMH",
     "type": "webpage",
@@ -1195,8 +1645,290 @@
       "treatment"
     ],
     "category": "Stress & Burnout"
+  },
+  {
+    "id": 123,
+    "title": "Stress",
+    "source": "WHO",
+    "type": "webpage",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+    "description": "Explains what stress is, how it affects mental and physical health, and how people respond differently to challenging situations. Discusses everyday coping strategies, including routines, sleep, physical activity, and social connections.",
+    "tags": ["stress", "symptoms", "coping strategies", "daily routine", "sleep", "self-care"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 124,
+    "title": "Burn-out an occupational phenomenon: International Classification of Diseases",
+    "source": "WHO",
+    "type": "webpage",
+    "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases/",
+    "description": "Explains the ICD-11 classification of burnout as a phenomenon associated with unmanaged chronic workplace stress rather than a medical condition. Describes exhaustion, detachment from work, and reduced professional effectiveness.",
+    "tags": ["burnout", "workplace stress", "exhaustion", "occupational health", "icd-11", "work performance"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 125,
+    "title": "Doing What Matters in Times of Stress",
+    "source": "WHO",
+    "type": "webpage",
+    "url": "https://www.who.int/publications/i/item/9789240003927",
+    "description": "Introduces an illustrated self-help guide for coping with adversity and stressful experiences. The publication page provides access to a guide designed to help people practice stress management skills in everyday life.",
+    "tags": ["stress", "self-help", "coping skills", "resilience", "adversity", "emotional wellbeing"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 126,
+    "title": "I'm So Stressed Out! Fact Sheet",
+    "source": "NIMH",
+    "type": "webpage",
+    "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+    "description": "Explains the differences between stress and anxiety, including responses to school demands and other external pressures. Describes coping habits and when persistent distress may warrant professional support.",
+    "tags": ["stress", "anxiety", "overwhelm", "school stress", "coping strategies", "help seeking"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 127,
+    "title": "Managing Stress",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/mental-health/living-with/",
+    "description": "Describes the effects of short-term and prolonged stress on health. Offers practical ways to manage everyday pressures through healthy routines, rest, physical activity, social support, and access to additional help.",
+    "tags": ["stress", "chronic stress", "self-care", "sleep", "exercise", "social support"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 128,
+    "title": "Stress and Work",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/niosh/stress/about/index.html",
+    "description": "Introduces occupational stress and explains how a mismatch between job demands and available resources can affect workers' health. Highlights research on working conditions and approaches to creating healthier workplaces.",
+    "tags": ["workplace stress", "occupational health", "job demands", "work environment", "prevention"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 129,
+    "title": "Providing Support for Worker Mental Health",
+    "source": "CDC",
+    "type": "webpage",
+    "url": "https://www.cdc.gov/mental-health/caring/providing-support-for-workers-and-professionals.html",
+    "description": "Discusses how stressful working conditions and burnout can affect employee wellbeing. Describes the role of supervisors, organizational policies, and individual coping strategies in supporting workers and preventing excessive stress.",
+    "tags": ["burnout", "workplace stress", "employee wellbeing", "management support", "prevention"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 130,
+    "title": "Stress - NHS",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+    "description": "Describes physical, emotional, and behavioral signs of stress, including muscle tension, irritability, difficulty concentrating, and disrupted sleep. Provides self-help guidance and information about obtaining support when stress becomes difficult to manage.",
+    "tags": ["stress", "symptoms", "irritability", "concentration", "sleep problems", "help seeking"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 131,
+    "title": "Work-related stress",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/work-related-stress/",
+    "description": "Explains how workplace pressures can affect motivation, thoughts, emotions, and behavior. Offers practical approaches to recognizing work-related stress, managing difficult situations, and seeking appropriate support.",
+    "tags": ["workplace stress", "motivation", "overwhelm", "coping strategies", "work-life balance", "support"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 132,
+    "title": "Breathing exercises for stress",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+    "description": "Provides instructions for a gentle breathing exercise that can be practiced in different positions and settings. Encourages regular practice as a simple way to manage moments of stress, anxiety, or panic.",
+    "tags": ["stress", "breathing exercises", "relaxation", "panic", "self-help", "coping skills"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 133,
+    "title": "10 stress busters",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/tips-to-reduce-stress/",
+    "description": "Presents practical ways to manage stress by identifying its causes, staying active, building supportive relationships, and focusing on manageable problems. Encourages healthy coping habits and making time for personal needs.",
+    "tags": ["stress management", "exercise", "social support", "problem solving", "self-care", "resilience"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 134,
+    "title": "Student stress",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/help-for-teenagers-young-adults-and-students/student-stress-self-help-tips/",
+    "description": "Discusses pressures associated with university life, including coursework, exams, financial concerns, and adjusting to unfamiliar surroundings. Explains how stress can affect academic performance and offers self-help suggestions and support options.",
+    "tags": ["student stress", "university", "academic pressure", "deadlines", "adjustment", "mental health support"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 135,
+    "title": "Tips on preparing for exams",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/help-for-teenagers-young-adults-and-students/tips-on-preparing-for-exams/",
+    "description": "Offers practical advice for reducing exam-related pressure through realistic study schedules, effective revision methods, breaks, and healthy routines. Encourages students to ask for help when they have difficulty understanding course material.",
+    "tags": ["exam stress", "study skills", "time management", "academic pressure", "revision", "sleep"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 136,
+    "title": "Job burnout: How to spot it and take action",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/burnout/art-20046642",
+    "description": "Describes work-related burnout, possible warning signs, contributing workplace factors, and potential health consequences. Discusses ways to address job demands, obtain support, and improve wellbeing when work becomes exhausting.",
+    "tags": ["burnout", "job stress", "exhaustion", "workplace", "work-life balance", "recovery"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 137,
+    "title": "Stress symptoms: Effects on your body and behavior",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/stress-symptoms/art-20050987",
+    "description": "Explains how stress can influence the body, mood, and behavior through symptoms such as headaches, fatigue, irritability, and changes in habits. Discusses stress management and when continuing symptoms should be assessed by a healthcare professional.",
+    "tags": ["stress", "physical symptoms", "fatigue", "mood", "behavior", "chronic stress"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 138,
+    "title": "Relaxation techniques: Try these steps to lower stress",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/relaxation-technique/art-20045368",
+    "description": "Introduces relaxation methods that may help reduce the physical and emotional effects of stress. Describes approaches such as progressive muscle relaxation and visualization, and emphasizes developing these skills through regular practice.",
+    "tags": ["stress relief", "relaxation", "muscle relaxation", "visualization", "coping skills", "self-care"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 139,
+    "title": "Stress relievers: Tips to tame stress",
+    "source": "Mayo Clinic",
+    "type": "webpage",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/stress-relievers/art-20047257",
+    "description": "Offers everyday approaches for managing stress, including physical activity, meditation, enjoyable activities, adequate sleep, and supportive relationships. Encourages finding realistic ways to reduce tension and seeking additional help when needed.",
+    "tags": ["stress management", "meditation", "exercise", "sleep", "social support", "relaxation"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 140,
+    "title": "Coping with stress at work",
+    "source": "American Psychological Association (APA)",
+    "type": "webpage",
+    "url": "https://www.apa.org/topics/healthy-workplaces/work-stress",
+    "description": "Discusses workplace stressors such as excessive workloads, limited control, and unclear expectations. Recommends identifying patterns of stress, setting boundaries, allowing recovery time, communicating with supervisors, and seeking support.",
+    "tags": ["workplace stress", "workload", "boundaries", "burnout prevention", "work-life balance", "recovery"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 141,
+    "title": "Burnout: Symptoms, Treatment, and Coping Strategy Tips",
+    "source": "HelpGuide",
+    "type": "webpage",
+    "url": "https://www.helpguide.org/mental-health/stress/burnout-prevention-and-recovery",
+    "description": "Explores signs of burnout, including exhaustion and reduced motivation, and discusses how prolonged stress can interfere with everyday functioning. Offers approaches to recovery through addressing stressors, social connection, rest, and healthier routines.",
+    "tags": ["burnout", "emotional exhaustion", "motivation", "recovery", "chronic stress", "social support"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 142,
+    "title": "Stress Management: Strategies to Deal with Stress",
+    "source": "HelpGuide",
+    "type": "webpage",
+    "url": "https://www.helpguide.org/mental-health/stress/stress-management",
+    "description": "Introduces strategies for identifying sources of stress and changing how people respond to difficult circumstances. Discusses reducing unnecessary demands, managing time, making room for relaxation, and developing healthier coping habits.",
+    "tags": ["stress management", "time management", "coping strategies", "resilience", "relaxation", "self-help"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 143,
+    "title": "Quick Stress Relief",
+    "source": "HelpGuide",
+    "type": "webpage",
+    "url": "https://www.helpguide.org/mental-health/stress/quick-stress-relief",
+    "description": "Describes techniques for reducing stress in the moment by using sensory experiences and paying attention to individual stress responses. Provides examples of ways to calm down during everyday situations at home, work, or elsewhere.",
+    "tags": ["acute stress", "sensory techniques", "relaxation", "coping skills", "overwhelm", "self-help"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 144,
+    "title": "Caregiver Burnout and Caregiver Stress",
+    "source": "HelpGuide",
+    "type": "webpage",
+    "url": "https://www.helpguide.org/family/caregiving/caregiver-stress-and-burnout",
+    "description": "Discusses the emotional and physical strain of caring for a loved one and signs of caregiver exhaustion. Offers suggestions for sharing responsibilities, taking breaks, finding support, and maintaining personal wellbeing.",
+    "tags": ["caregiver stress", "caregiver burnout", "exhaustion", "caregiving", "respite", "social support"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 145,
+    "title": "Stress and your health",
+    "source": "MedlinePlus",
+    "type": "webpage",
+    "url": "https://medlineplus.gov/ency/article/003211.htm",
+    "description": "Explains the body's response to stressful situations and the distinction between temporary and persistent stress. Discusses how long-term stress may affect health, energy, concentration, and daily functioning.",
+    "tags": ["stress", "chronic stress", "physical health", "fatigue", "concentration", "stress response"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 146,
+    "title": "Overcoming job stress",
+    "source": "MedlinePlus",
+    "type": "webpage",
+    "url": "https://www.medlineplus.gov/ency/patientinstructions/000884.htm",
+    "description": "Describes common sources of occupational stress, including workload and workplace organization, and their effects on health. Offers practical suggestions for addressing work pressures and developing healthier coping habits.",
+    "tags": ["job stress", "workload", "workplace", "coping strategies", "occupational health", "self-care"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 147,
+    "title": "Relaxation techniques for stress",
+    "source": "MedlinePlus",
+    "type": "webpage",
+    "url": "https://medlineplus.gov/ency/patientinstructions/000874.htm",
+    "description": "Explains how relaxation exercises can counter the body's stress response. Introduces techniques such as deep breathing, meditation, progressive muscle relaxation, and biofeedback to help manage tension.",
+    "tags": ["stress", "relaxation techniques", "deep breathing", "meditation", "biofeedback", "muscle relaxation"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 148,
+    "title": "Learn to manage stress",
+    "source": "MedlinePlus",
+    "type": "webpage",
+    "url": "https://medlineplus.gov/ency/article/001942.htm",
+    "description": "Discusses recognizing stress and identifying unhelpful coping behaviors. Provides suggestions for managing everyday challenges through exercise, relaxation, adequate sleep, healthy habits, and professional support when needed.",
+    "tags": ["stress management", "coping skills", "sleep", "exercise", "healthy habits", "help seeking"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 149,
+    "title": "Stress Management",
+    "source": "University of Illinois Counseling Center",
+    "type": "webpage",
+    "url": "https://www.counselingcenter.illinois.edu/brochure-stress-management",
+    "description": "A university counseling resource explaining stress management and ways to develop healthier responses to demanding situations. Encourages students to use available campus counseling, health, and wellness resources when additional support is needed.",
+    "tags": ["student stress", "university", "stress management", "counseling", "coping skills", "campus resources"],
+    "category": "Stress & Burnout"
+  },
+  {
+    "id": 150,
+    "title": "How to fall asleep faster and sleep better",
+    "source": "NHS",
+    "type": "webpage",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/",
+    "description": "Provides practical advice for improving sleep when worries and stress interfere with rest. Discusses regular sleep schedules, relaxing before bedtime, writing down concerns, creating a comfortable sleeping environment, and staying active.",
+    "tags": ["stress", "sleep problems", "sleep hygiene", "worries", "bedtime routine", "relaxation"],
+    "category": "Stress & Burnout"
   }
 ]
+
+
 
 
 
