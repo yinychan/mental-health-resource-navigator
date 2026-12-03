@@ -76,7 +76,7 @@ def generate_summary(text, title, url):
     Title: {title}
     URL: {url}
     
-    1. Write a concise, 500-1000 word plain-language summary based on the text that helps a layperson understand the core topic. Ensure to maintain the original content's meaning.
+    1. Write a concise, 500-1000 word plain-language summary that helps a layperson understand the core topic. Ensure to maintain the original text's meaning.
     2. Extract 5-7 relevant keywords, which you will give me as an array of keywords.
 
     Text:
