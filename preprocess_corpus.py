@@ -1,8 +1,6 @@
 import os, re, json, time
 from datetime import datetime
-import requests
-from bs4 import BeautifulSoup
-import ollama
+from trafilatura import fetch_url, baseline
 from youtube_transcript_api import YouTubeTranscriptApi
 
 def fetch_text(url):
@@ -10,28 +8,10 @@ def fetch_text(url):
         return ""
 
     try:
-        # look like a browser to prevent websites from blocking us
-        headers = {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-        }
-        response = requests.get(url, headers=headers, timeout=10)
-        response.raise_for_status()
-
-        soup = BeautifulSoup(response.content, 'html.parser')
-        
-        if soup.body:
-            soup = soup.body
-
-        # strip these html tags from soup
-        for tag in soup(['script', 'style', 'header', 'footer', 'nav', 'img', 'a', 'button', 'svg', 'aside']):
-            tag.decompose()
-
-        # this is good enough for now, 
-        # we can further clean the content if needed
-        clean_text = soup.get_text(separator=' ', strip=True)
+        downloaded = fetch_url(url)
+        _, clean_text, _ = baseline(downloaded) # tuple output: postbody, clean_text, len_text
 
         return clean_text
-
     except Exception as e:
         print(f"[Error] Could not fetch {url}: {e}")
         return ""
@@ -65,38 +45,6 @@ def fetch_transcript(url):
         return ""
     else:
         return " ".join(snippet["text"] for snippet in data)
-
-def generate_summary(text, title, url):
-    if not text:
-        return {"summary": "", "keywords": []}
-    
-    prompt = f"""
-    You are a mental health information specialist. 
-    Below is the text about mental health scraped from either a webpage or video transcript. 
-    Title: {title}
-    URL: {url}
-    
-    1. Write a concise, 500-1000 word plain-language summary that helps a layperson understand the core topic. Ensure to maintain the original text's meaning.
-    2. Extract 5-7 relevant keywords, which you will give me as an array of keywords.
-
-    Text:
-    {text}
-
-    Return only a JSON object with keys: "summary" and "keywords".
-    Do not include markdown formatting. If your response starts with "Here is...", then it's in the wrong format. 
-    Expected response format: {{"summary": "This article explains...", "keywords": ["anxiety", "coping", "therapy"]}}
-    """
-    try:
-        response = ollama.chat(
-            model="llama3.2:latest",
-            messages=[
-                {"role": "user", "content":prompt},
-            ],
-        )
-        return json.loads(response["message"]["content"])
-    except Exception as e:
-        print(f"Error for {url}: {e}")
-        return {"summary": "", "keywords": []}
     
 def preprocess_corpus(input_json, output_json):
 
@@ -131,18 +79,16 @@ def preprocess_corpus(input_json, output_json):
             else:
                 print(f"Successfully retrieved: {clean_text}")
 
-            summary = generate_summary(clean_text, title, url) # get longer summary text from LLM
-
             # output this into a new json file using this structure:
             processed_data.append({
                 "id": doc.get('id', _),
                 "title": title,
                 "source": doc.get('source', ''),
-                "type": doc.get('type', 'webpage'),
                 "url": url,
-                "summary": summary["summary"],
-                "keywords": summary["keywords"],
-                "category": doc.get('category', '')
+                "category": doc.get('category', ''),
+                "type": type,
+                "raw_content": clean_text,
+                "tags": doc.get('tags', [])
             })
 
             time.sleep(0.5)
@@ -159,4 +105,4 @@ def preprocess_corpus(input_json, output_json):
 
 if __name__ == "__main__":
     timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-    preprocess_corpus("data/curated.json", f"data/scraped/{timestamp}.json")
+    preprocess_corpus("data/curated.json", f"data/processed/clean_data_{timestamp}.json")
