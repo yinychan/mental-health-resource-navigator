@@ -31,15 +31,16 @@ def fetch_transcript(url):
     if os.path.exists(cache):
         with open(cache) as f:
             data = json.load(f)
-
     # if not yet cached:
-    try:
-        fetched = YouTubeTranscriptApi().fetch(video_id)
-        data = [{"text": s.text, "start": s.start} for s in fetched]
-        with open(cache, "w") as f:
-            json.dump(data, f) 
-    except Exception as e:
-        print(f"[Error] Could not transcribe {url}: {e}")
+    else:
+        try:
+            fetched = YouTubeTranscriptApi().fetch(video_id)
+            data = [{"text": s.text, "start": s.start} for s in fetched]
+            with open(cache, "w") as f:
+                json.dump(data, f) 
+        except Exception as e:
+            print(f"[Error] Could not transcribe {url}: {e}")
+
     
     if not data:
         return ""
