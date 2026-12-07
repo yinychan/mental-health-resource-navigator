@@ -38,4 +38,5 @@ tzdata==2026.6
 tzlocal==5.4.5
 urllib3==2.8.0
 youtube-transcript-api==1.2.5
-rank-bm25==0.2.2numpy==2.5.3
+rank-bm25==0.2.2
+numpy==2.5.3
