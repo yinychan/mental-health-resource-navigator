@@ -43,6 +43,7 @@
                 <input type="text" placeholder="Ask anything about mental health..." id="query" class="input" />
                 <input type="hidden" name="top_k" id="top_k" value="5" />
                 <input type="hidden" name="retrieval" id="retrieval" value="bm25" />
+                <!--bm25, dense, hybrid-->
             </form>
         </div>
         <div class="suggestions">
@@ -59,6 +60,7 @@
         import { marked } from "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js";
         import DOMPurify from "https://cdn.jsdelivr.net/npm/dompurify/+esm";    
 
+        const searchURL = "http://127.0.0.1:8000/search"
         const userQuery = document.getElementById("query")
         const top_k = document.getElementById("top_k")
         const retrieval = document.getElementById("retrieval")
@@ -74,7 +76,7 @@
         const searcher = async (query) => {
             try {
                 loaderDisplay(true)
-                const response = await fetch("http://127.0.0.1:8000/search", {
+                const response = await fetch(searchURL, {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({

@@ -4,6 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from retrieval.data_loader import load_corpus
+from retrieval.dense_retrieval import DenseRetriever
 from retrieval.bm25 import BM25Retriever
 from utils.chunking import get_chunks
 
@@ -18,9 +19,8 @@ app.add_middleware(
 try:
     corpus = load_corpus(processed_path="data/processed/clean_data_merged.json")
     chunks = get_chunks(corpus) # we need the rag_summarizer (LLM) to respond with more accurate summary based on the given sources, so we need to break up the raw_content to chunks
-    retriever = BM25Retriever(chunks)
 except Exception as e:
-    print(f"An error occurred: {str(e)}")
+        print(f"An error occurred (chunks): {str(e)}")       
 
 def rag_summarizer(query, results):
     model = "llama3.2:3b"
@@ -39,25 +39,6 @@ def rag_summarizer(query, results):
 
     user_prompt = f"Question: {query}\n\nEvidence:\n{evidence}"
 
-    # all_content = "\n".join(
-    #     f"Title: {result["title"]}\n{result["content"]}" 
-    #     for result in results if result["content"]
-    # )
-
-    # system_prompt = (
-    #     "You are a mental health professional, so answer as if you're a professional. "
-    #     "The given sources, the articles or video transcripts, are the only knowledge you have on the subject. "
-    #     "Answer the question using only the sources given to you. "
-    #     "Give a concise 2-paragraph summary. "
-    #     "Answer like you're a mental health professional; do not write an introduction or preamble. "
-    #     "Do not introduce, describe, or announce the answer or the sources"
-    #     "Do not include a title, heading, greeting, conclusion, or follow-up offer. Do not restate the question. "
-    #     "If the given articles don't support an answer, give no response."
-    # )
-    # user_prompt = (
-    #     f"Question: {query}\n\n"
-    #     f"Articles your answer will be based on:\n{all_content}"
-    # )
     messages = [{"role": "system", "content": system_prompt}]
     messages.append({"role": "user", "content": user_prompt})
 
@@ -79,6 +60,20 @@ def search(request: SearchRequest):
 
     if not query:
         raise HTTPException(status_code=422, detail="Query cannot be blank")
+
+    try:
+        match request.retrieval:
+            case "bm25":
+                retriever = BM25Retriever(chunks)
+            case "dense":
+                retriever = DenseRetriever(chunks)
+                # TODO change up the denseretriever so it can accept chunks
+            case "hybrid":
+                pass
+            case _:
+                retriever = BM25Retriever(chunks) # baseline
+    except Exception as e:
+        print(f"An error occurred (retriever): {str(e)}")
 
     results = retriever.search(query, top_k=request.top_k)
 
