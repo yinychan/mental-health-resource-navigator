@@ -39,9 +39,11 @@
     <div class="wrapper">
         <h1>Mental Health Resources</h1>
         <div class="searcher">
-            <input type="text" placeholder="Ask anything about mental health..." id="query" class="input" />
-            <input type="hidden" name="top_k" id="top_k" value="5" />
-            <input type="hidden" name="retrieval" id="retrieval" value="bm25" />
+            <form id="form">
+                <input type="text" placeholder="Ask anything about mental health..." id="query" class="input" />
+                <input type="hidden" name="top_k" id="top_k" value="5" />
+                <input type="hidden" name="retrieval" id="retrieval" value="bm25" />
+            </form>
         </div>
         <div class="suggestions">
             <button class="query" data-query="What are the common signs of ADHD in adults?">What are the common signs of ADHD in adults?</button>
@@ -57,6 +59,7 @@
         import { marked } from "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js";
         import DOMPurify from "https://cdn.jsdelivr.net/npm/dompurify/+esm";    
 
+        const userQuery = document.getElementById("query")
         const top_k = document.getElementById("top_k")
         const retrieval = document.getElementById("retrieval")
         const loader = document.getElementById("loader")
@@ -125,22 +128,33 @@
                 sourceList.append(listItem);
             });
 
-            references.append(heading, sourceList)
+            references.replaceChildren(heading, sourceList)
         }
 
+        const generateAnswers = async (query) => {
+            const data = await searcher(query)
+
+            showQuestion(query)
+            showSummary(data.summary)
+            showSources(data.results)
+        }
+        
         const suggestions = document.querySelectorAll(".query")
 
         suggestions.forEach((btn) => {
             btn.addEventListener('click', async (e) => {
                 e.preventDefault()
-                const query = btn.dataset.query
-                const data = await searcher(query)
-
-                showQuestion(query)
-                showSummary(data.summary)
-                showSources(data.results)
+                generateAnswers(btn.dataset.query)
             })
         })
+
+        const questionForm = document.getElementById("form")    
+
+        questionForm.addEventListener('submit', async (e) => {
+            e.preventDefault()
+            generateAnswers(userQuery.value)
+        })
+
     </script>
 </body>
 </html>
