@@ -26,7 +26,7 @@
         .loader span {width: fit-content;font-weight: 600;font-size: 2em;padding-bottom: 8px;background: linear-gradient(currentColor 0 0) 0 100%/0% 3px no-repeat;animation: l2 3s linear infinite;}
         @keyframes l2 {to{background-size: 100% 3px}}
         h2:not(:empty, .response h2){margin-top:20px;}
-        .response{padding:20px;max-width:800px;margin-left:auto;margin-right:auto;}
+        .response{padding:20px;width:800px;max-width:100vw;margin-left:auto;margin-right:auto;}
         .response p,.response ol,.response ul{margin-bottom:1.5em;}
         .response a{color:inherit;}
         .response a:hover{text-decoration:none;color:rgb(56, 107, 159);}
@@ -93,6 +93,7 @@
                 throw error
             } finally {
                 loaderDisplay(false)
+                questionForm.reset()
             }
         }
 
