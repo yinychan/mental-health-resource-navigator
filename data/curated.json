@@ -725,19 +725,19 @@
     "category": "Autism"
   },
   {
-    "id": 48,
-    "title": "Other conditions that affect autistic people",
-    "source": "NHS",
-    "type": "webpage",
-    "url": "https://www.nhs.uk/conditions/autism/support/other-conditions/",
-    "description": "Explains that autistic people may experience additional developmental, physical, or mental health conditions. Discusses examples such as ADHD, anxiety, and sleep difficulties, and the importance of considering these separately when assessing support needs. Highlights why individual care should account for coexisting conditions rather than attributing every difficulty to autism.",
-    "tags": [
-      "autism",
-      "coexisting conditions",
-      "mental health"
-    ],
-    "category": "Autism"
-  },
+  "id": 48,
+  "title": "Co-occurring conditions",
+  "source": "Autism Central",
+  "type": "webpage",
+  "url": "https://www.autismcentral.nhs.uk/guidance/co-occurring-conditions",
+  "description": "Introduces conditions that can co-occur with autism, including ADHD, dyslexia, epilepsy, anxiety, and depression. Describes how these conditions can affect attention, learning, and daily life, and suggests speaking with a GP about concerns.",
+  "tags": [
+    "autism",
+    "coexisting conditions",
+    "mental health"
+  ],
+  "category": "Autism"
+},
   {
     "id": 49,
     "title": "Autism Spectrum Disorder",
@@ -886,18 +886,18 @@
     "category": "Autism"
   },
   {
-    "id": 59,
-    "title": "Communication tools",
-    "source": "National Autistic Society",
-    "type": "webpage",
-    "url": "https://www.autism.org.uk/advice-and-guidance/topics/communication/communication-tools/all-audiences",
-    "description": "Discusses communication tools and approaches for autistic people with different communication preferences and abilities. Addresses alternative methods of expressing needs and making interactions more accessible. Emphasizes adapting communication support to the individual rather than assuming spoken language is the only effective way to communicate.",
-    "tags": [
-      "autism",
-      "communication",
-      "accessibility"
-    ],
-    "category": "Autism"
+  "id": 59,
+  "title": "Augmentative and Alternative Communication (AAC)",
+  "source": "Communication Health Support Association",
+  "type": "webpage",
+  "url": "https://helpingyoucommunicate.org/article/augmentative-and-alternative-communication-aac",
+  "description": "Explains how people who have difficulty speaking can use augmentative and alternative communication (AAC). Describes low-tech and high-tech options and how a speech-language pathologist can help someone choose tools that fit their communication needs.",
+  "tags": [
+    "augmentative and alternative communication",
+    "communication tools",
+    "accessibility"
+  ],
+  "category": "Autism"
   },
   {
     "id": 60,
