@@ -177,8 +177,8 @@ def preprocess_corpus(input_json, output_json):
                 clean_text, status = fetch_text(url) # scraping function
 
                 is_incapsula_block = ( # catching blocked content from apa.org
-                    "request unsuccessful" in clean_text
-                    and "incapsula incident id" in clean_text
+                    "request unsuccessful" in clean_text.casefold()
+                    and "incapsula incident id" in clean_text.casefold()
                 )
 
                 if not clean_text or is_incapsula_block:
