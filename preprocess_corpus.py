@@ -50,7 +50,7 @@ def fetch_text(url):
         return ""
 
 def parse_json(text):
-    """Read JSON from a model reply, ignoring code fences or extra words around it."""
+    # Adapted from MP3
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
     try:
         return json.loads(text)
@@ -102,7 +102,7 @@ def gemini_video(url, json_output=False, high_res=False):
                 raise
 
 def youtube_id(url):
-    """The 11 character video id inside a YouTube link, or None."""
+    # Adapted from MP3
     m = re.search(r"(?:v=|youtu\.be/|shorts/|embed/)([A-Za-z0-9_-]{11})", url or "")
     return m.group(1) if m else None
 

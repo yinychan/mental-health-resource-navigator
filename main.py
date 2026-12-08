@@ -23,15 +23,16 @@ def main(retrieval="bm25", top_k=5):
         TODO 
         UI: 
         - large input in the middle
-        - tabs: BM25, Dense, Hybrid
-        - thinking icon
+        - (maybe) tabs: BM25, Dense, Hybrid (Default)
+        - loader ...
         - output: 
             - large input is at the top of page
             - resulting article below
             - below article is a "references" section listing the top_k
+        - (maybe) separate page, we can display eval results for each retrieval method (maybe?)
 
         1. a user asks "What is ADHD?"
-        2. the application gives an article-like summary based on the top_k raw_content
+        2. the application (via llama3.2:3b) gives an article-like summary based on the top_k raw_content
         3. then at the bottom references the resources used to generate the answers
         """
     
