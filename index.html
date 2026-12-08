@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health Resource Navigator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <style>
+        * {padding:0;margin:0;box-sizing:border-box;}
+        body{font-family:"Inter",sans-serif;font-size:18px;line-height:1.5;color:rgb(7, 51, 94);background-color:rgb(249, 244, 230);min-height:100vh;}
+        .wrapper{max-width:1024px;min-height:inherit;margin-left:auto;margin-right:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+        h1{font-weight:600;padding:20px;font-size:3em;}
+        h2{padding:20px;font-size:1.75em;font-weight:500;}
+        ol,ul{padding-left:40px;}
+        .searcher{width:100%;max-width:600px;padding:20px;}
+        input,button{font-family:"Inter", sans-serif;}
+        .input{width:100%;padding:0.75em 1.25em;font-size:1.25em;border:1px solid rgb(160, 186, 212);border-radius:50px;outline:0;box-shadow:0 0 4px rgb(200, 217, 233);}
+        .input::placeholder{color:rgb(148, 163, 189);}
+        .input:focus{outline:0;border-color:rgb(56, 107, 159)}
+        .suggestions{padding:20px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;}
+        .query{cursor:pointer;font-size:0.85em;color:rgb(7, 51, 94);background-color:rgb(231, 235, 239);padding:0.75em 1.25em;border-radius:50px;border:0;outline:0;}
+        .query:hover{background-color:rgb(218, 226, 234);}
+        .loader{position:fixed;background:rgba(193, 179, 179, 0.95);width:100vw;height:100vh;top:0;right:0;bottom:0;left:0;display:flex;justify-content:center;align-items:center;}
+        .loader span {width: fit-content;font-weight: 600;font-size: 2em;padding-bottom: 8px;background: linear-gradient(currentColor 0 0) 0 100%/0% 3px no-repeat;animation: l2 3s linear infinite;}
+        @keyframes l2 {to{background-size: 100% 3px}}
+        h2:not(:empty, .response h2){margin-top:20px;}
+        .response{padding:20px;max-width:800px;margin-left:auto;margin-right:auto;}
+        .response p,.response ol,.response ul{margin-bottom:1.5em;}
+        .response a{color:inherit;}
+        .response a:hover{text-decoration:none;color:rgb(56, 107, 159);}
+        .response li{margin-bottom:0.5em}
+        .response:last-child:not(:empty){margin-bottom:20px;padding-top:0;}
+        .response:last-child h2{padding-top:0;}
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Mental Health Resources</h1>
+        <div class="searcher">
+            <input type="text" placeholder="Ask anything about mental health..." id="query" class="input" />
+            <input type="hidden" name="top_k" id="top_k" value="5" />
+            <input type="hidden" name="retrieval" id="retrieval" value="bm25" />
+        </div>
+        <div class="suggestions">
+            <button class="query" data-query="What are the common signs of ADHD in adults?">What are the common signs of ADHD in adults?</button>
+            <button class="query" data-query="How can I deal with panic attacks?">How can I deal with panic attacks?</button>
+            <button class="query" data-query="What should I expect during an autism assessment?">What should I expect during an autism assessment?</button>
+        </div>
+        <h2 id="question"></h2>
+        <div id="summary" class="response"></div>
+        <div id="references" class="response"></div>
+    </div>
+    <div id="loader" class="loader" style="display:none;"><span>Hang on...</span></div>
+    <script type="module">
+        import { marked } from "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js";
+        import DOMPurify from "https://cdn.jsdelivr.net/npm/dompurify/+esm";    
+
+        const top_k = document.getElementById("top_k")
+        const retrieval = document.getElementById("retrieval")
+        const loader = document.getElementById("loader")
+        const question = document.getElementById("question")
+        const summary = document.getElementById("summary")
+        const references = document.getElementById("references")
+
+        const loaderDisplay = (display) => {
+            loader.style.display = display ? "flex" : "none"
+        }
+
+        const searcher = async (query) => {
+            try {
+                loaderDisplay(true)
+                const response = await fetch("http://127.0.0.1:8000/search", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        query: query,
+                        top_k: top_k.value,
+                        retrieval: retrieval.value,
+                    }),
+                })
+                if (!response.ok) {
+                    loaderDisplay(false)
+                    throw new Error(`Search failed: ${response.status}`)
+                }
+                return await response.json()
+            } catch (error) {
+                console.error(error.message)
+                throw error
+            } finally {
+                loaderDisplay(false)
+            }
+        }
+
+        const showQuestion = (query) => {
+            question.innerText = query
+        }
+
+        const showSummary = (summaryText) => {
+            const html = marked.parse(summaryText)
+            summary.innerHTML = DOMPurify.sanitize(html)
+        }
+
+        const showSources = (sources) => {
+            const heading = document.createElement('h2')
+            heading.textContent = 'References'
+            
+            const sourceList = document.createElement('ul')
+            const seenIds = new Set();
+
+            sources.forEach((item) => {
+                if (seenIds.has(item.id)) return;
+                seenIds.add(item.id);
+
+                const listItem = document.createElement("li");
+                const link = document.createElement("a");
+
+                link.href = item.url;
+                link.textContent = `${item.title} [${item.id}], Source: ${item.source}`;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+
+                listItem.append(link);
+                sourceList.append(listItem);
+            });
+
+            references.append(heading, sourceList)
+        }
+
+        const suggestions = document.querySelectorAll(".query")
+
+        suggestions.forEach((btn) => {
+            btn.addEventListener('click', async (e) => {
+                e.preventDefault()
+                const query = btn.dataset.query
+                const data = await searcher(query)
+
+                showQuestion(query)
+                showSummary(data.summary)
+                showSources(data.results)
+            })
+        })
+    </script>
+</body>
+</html>
