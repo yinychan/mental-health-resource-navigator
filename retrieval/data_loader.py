@@ -29,6 +29,8 @@ def load_corpus(
     corpus = []
 
     for doc in curated:
+        if doc["id"] not  in processed_by_id:
+            continue
         resource = doc.copy()
 
         extracted = processed_by_id.get(doc["id"], {})
