@@ -12,17 +12,34 @@ class DenseRetriever:
             "search_document: " + doc["search_text"]
             for doc in corpus
         ]
+
+        ## START need to be able to pass in chunks instead of entire document
+        embeddings = []
+        batch_size = 8
+
+        for start in range(0, len(self.documents), batch_size):
+            # embedding 8 sentences at a time instead of the entire document
+            print("Generating chunk embedding")
+            batch = self.documents[start:start + batch_size] 
+            response = ollama.embed(model=self.model_name, input=batch)
+
+            # collecting vectors in document order
+            embeddings.extend(response["embeddings"])  
+        
+        # convert embeddings into matrix
+        self.embeddings = np.array(embeddings)
+        ## END 
         
         # use ollama to convert each document into a vector embedding
         # the search_document prefix tells the model we are embedding documents
-        print("Generating document embeddings")
-        response = ollama.embed(
-            model = self.model_name,
-            input = self.documents
-        )
+        # print("Generating document embeddings")
+        # response = ollama.embed(
+        #     model = self.model_name,
+        #     input = self.documents
+        # )
 
         # convert the returned embeddings into a numpy array
-        self.embeddings = np.array(response["embeddings"])
+        # self.embeddings = np.array(response["embeddings"])
         # normalize document embeddings to calculate cosine similarity
         self.embeddings = self.embeddings / np.linalg.norm(
             self.embeddings, axis = 1, keepdims = True
