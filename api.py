@@ -2,10 +2,12 @@ from ollama import chat
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
+from threading import Lock
 
 from retrieval.data_loader import load_corpus
 from retrieval.dense_retrieval import DenseRetriever
 from retrieval.bm25 import BM25Retriever
+from retrieval.hybrid_retrieval import HybridRetriever
 from utils.chunking import get_chunks
 
 app = FastAPI()
@@ -54,6 +56,27 @@ class SearchRequest(BaseModel):
     top_k: int = Field(default=5, ge=1)
     retrieval: str = "bm25"
 
+# Caching retriever method types
+# Lock to prevent multiple threads from interrupting eachother when run concurrently
+retrievers = {}
+retriever_lock = Lock()
+
+def get_retriever(method):
+    if method not in ("bm25", "dense", "hybrid"):
+        method = "bm25"
+
+    with retriever_lock:
+        if method not in retrievers:
+            match method:
+                case "bm25":
+                    retrievers[method] = BM25Retriever(chunks)
+                case "dense":
+                    retrievers[method] = DenseRetriever(chunks)
+                case "hybrid":
+                    retrievers[method] = HybridRetriever(chunks)
+
+        return retrievers[method]
+
 @app.post("/search")
 def search(request: SearchRequest):
     query = request.query.strip()
@@ -61,20 +84,7 @@ def search(request: SearchRequest):
     if not query:
         raise HTTPException(status_code=422, detail="Query cannot be blank")
 
-    try:
-        match request.retrieval:
-            case "bm25":
-                retriever = BM25Retriever(chunks)
-            case "dense":
-                retriever = DenseRetriever(chunks)
-                # TODO change up the denseretriever so it can accept chunks
-            case "hybrid":
-                pass
-            case _:
-                retriever = BM25Retriever(chunks) # baseline
-    except Exception as e:
-        print(f"An error occurred (retriever): {str(e)}")
-
+    retriever = get_retriever(request.retrieval)
     results = retriever.search(query, top_k=request.top_k)
 
     return {
@@ -89,5 +99,10 @@ def search(request: SearchRequest):
                 "score": item["score"]
             }
             for item in results
-        ]
+        ],
+        "params": {
+            "top_k": request.top_k,
+            "retrieval": request.retrieval,
+            "query": query
+        }
     }

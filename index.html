@@ -10,23 +10,30 @@
     <style>
         * {padding:0;margin:0;box-sizing:border-box;}
         body{font-family:"Inter",sans-serif;font-size:18px;line-height:1.5;color:rgb(7, 51, 94);background-color:rgb(249, 244, 230);min-height:100vh;}
-        .wrapper{max-width:1024px;min-height:inherit;margin-left:auto;margin-right:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;}
-        h1{font-weight:600;padding:20px;font-size:3em;}
-        h2{padding:20px;font-size:1.75em;font-weight:500;}
+        .settings{width:100vw;padding:10px 20px;background:rgb(7, 51, 94);color:white;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content: space-between;}
+        .fieldset{display:flex;gap:10px;align-items:center;}
+        .option{padding:5px 10px;border-radius:50px;cursor:pointer;font-size:0.75em;line-height:1.25;color:white;}
+        .option:hover{background-color:rgb(24, 71, 117);}
+        .option[data-selected]{background-color:rgb(56, 107, 159);color:rgb(218, 226, 234);}
+        .wrapper{max-width:1024px;min-height:calc(100vh - 85px);margin-left:auto;margin-right:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+        h1{font-weight:600;padding:20px;font-size:3em;line-height:1.1;text-align:center;}
+        h2:not(:empty){padding:20px;font-size:1.75em;font-weight:500;}
         ol,ul{padding-left:40px;}
-        .searcher{width:100%;max-width:600px;padding:20px;}
+        .searcher{width:100%;max-width:600px;padding:20px;display:flex;gap:10px;}
         input,button{font-family:"Inter", sans-serif;}
+        .searcher form{width:100%;}
+        button{cursor:pointer;font-size:1em;line-height:1.5;outline:0;border:0;background-color:transparent;}
         .input{width:100%;padding:0.75em 1.25em;font-size:1.25em;border:1px solid rgb(160, 186, 212);border-radius:50px;outline:0;box-shadow:0 0 4px rgb(200, 217, 233);}
         .input::placeholder{color:rgb(148, 163, 189);}
         .input:focus{outline:0;border-color:rgb(56, 107, 159)}
         .suggestions{padding:20px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;}
-        .query{cursor:pointer;font-size:0.85em;color:rgb(7, 51, 94);background-color:rgb(231, 235, 239);padding:0.75em 1.25em;border-radius:50px;border:0;outline:0;}
+        .query{font-size:0.85em;color:rgb(7, 51, 94);background-color:rgb(231, 235, 239);padding:0.75em 1.25em;border-radius:50px;border:0;outline:0;}
         .query:hover{background-color:rgb(218, 226, 234);}
-        .loader{position:fixed;background:rgba(193, 179, 179, 0.95);width:100vw;height:100vh;top:0;right:0;bottom:0;left:0;display:flex;justify-content:center;align-items:center;}
+        .loader{position:fixed;background:rgba(193, 179, 179, 0.95);top:0;right:0;bottom:0;left:0;display:flex;justify-content:center;align-items:center;}
         .loader span {width: fit-content;font-weight: 600;font-size: 2em;padding-bottom: 8px;background: linear-gradient(currentColor 0 0) 0 100%/0% 3px no-repeat;animation: l2 3s linear infinite;}
         @keyframes l2 {to{background-size: 100% 3px}}
         h2:not(:empty, .response h2){margin-top:20px;}
-        .response{padding:20px;width:800px;max-width:100vw;margin-left:auto;margin-right:auto;}
+        .response:not(:empty){padding:20px;width:800px;max-width:100vw;margin-left:auto;margin-right:auto;}
         .response p,.response ol,.response ul{margin-bottom:1.5em;}
         .response a{color:inherit;}
         .response a:hover{text-decoration:none;color:rgb(56, 107, 159);}
@@ -36,14 +43,25 @@
     </style>
 </head>
 <body>
+    <div class="settings">
+        <div class="fieldset">
+            <button class="option" data-method="bm25" data-selected>BM25</button>
+            <button class="option" data-method="dense">Dense</button>
+            <button class="option" data-method="hybrid">Hybrid</button>
+        </div>
+        <div class="fieldset">
+            <button class="option" data-topk="5" data-selected>Top 5</button>
+            <button class="option" data-topk="10">Top 10</button>
+            <button class="option" data-topk="20">Top 20</button>
+        </div>
+    </div>
     <div class="wrapper">
         <h1>Mental Health Resources</h1>
         <div class="searcher">
             <form id="form">
                 <input type="text" placeholder="Ask anything about mental health..." id="query" class="input" />
                 <input type="hidden" name="top_k" id="top_k" value="5" />
-                <input type="hidden" name="retrieval" id="retrieval" value="dense" />
-                <!--bm25, dense, hybrid-->
+                <input type="hidden" name="retrieval" id="retrieval" value="bm25" />
             </form>
         </div>
         <div class="suggestions">
@@ -55,6 +73,7 @@
         <div id="summary" class="response"></div>
         <div id="references" class="response"></div>
     </div>
+    <footer id="disclaimer" class="footer"></footer>
     <div id="loader" class="loader" style="display:none;"><span>Hang on...</span></div>
     <script type="module">
         import { marked } from "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js";
@@ -68,6 +87,36 @@
         const question = document.getElementById("question")
         const summary = document.getElementById("summary")
         const references = document.getElementById("references")
+        const disclaimer = document.getElementById("disclaimer")
+
+        const buttonsMethod = document.querySelectorAll("[data-method]")
+        const buttonsTopk = document.querySelectorAll("[data-topk]")
+        const methodStorageKey = "RAGMethod"
+        const topkStorageKey = "RAGtopK"
+
+        buttonsMethod.forEach((btn) => {
+            btn.addEventListener("click", (e) => {
+                e.preventDefault();
+                retrieval.value = btn.dataset.method
+
+                buttonsMethod.forEach((ele) => {
+                    ele.removeAttribute("data-selected")
+                })
+                btn.setAttribute("data-selected", "")
+            })
+        })
+
+        buttonsTopk.forEach((btn) => {
+            btn.addEventListener("click", (e) => {
+                e.preventDefault();
+                top_k.value = btn.dataset.topk
+                
+                buttonsTopk.forEach((ele) => {
+                    ele.removeAttribute("data-selected")
+                })
+                btn.setAttribute("data-selected", "")
+            })
+        })
 
         const loaderDisplay = (display) => {
             loader.style.display = display ? "flex" : "none"
@@ -134,12 +183,20 @@
             references.replaceChildren(heading, sourceList)
         }
 
+        const showDisclaimer = (options) => {
+            disclaimer.innerHTML = `
+                <p>We provide general information, not diagnosis or treatment advice</p>
+                <p>Retrieval: ${options.retrieval} · Top ${options.top_k}</p>
+                `
+        }
+
         const generateAnswers = async (query) => {
             const data = await searcher(query)
 
             showQuestion(query)
             showSummary(data.summary)
             showSources(data.results)
+            // showDisclaimer(data.params)
         }
         
         const suggestions = document.querySelectorAll(".query")
