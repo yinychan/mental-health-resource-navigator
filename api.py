@@ -24,6 +24,8 @@ try:
 except Exception as e:
     print(f"An error occurred (chunks): {str(e)}")       
 
+llm_lock = Lock()
+
 def rag_summarizer(query, results):
     model = "llama3.2:3b"
 
@@ -44,10 +46,18 @@ def rag_summarizer(query, results):
     messages = [{"role": "system", "content": system_prompt}]
     messages.append({"role": "user", "content": user_prompt})
 
-    response = chat(
-        model=model,
-        messages=messages,
-        options={"temperature": 0.1, "num_predict": 400}
+    with llm_lock:
+        response = chat(
+            model=model,
+            messages=messages,
+            options={"temperature": 0.1, "num_predict": 400}
+        )
+    print(
+        f"load={response.load_duration / 1e9:.1f}s, "
+        f"prompt={response.prompt_eval_count} tokens/"
+        f"{response.prompt_eval_duration / 1e9:.1f}s, "
+        f"generated={response.eval_count} tokens/"
+        f"{response.eval_duration / 1e9:.1f}s"
     )
     return response["message"]["content"]
 
