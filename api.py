@@ -13,7 +13,7 @@ from utils.chunking import get_chunks
 app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["null"],
+    allow_origins=["https://yinychan.github.io","https://rag.madebyyin.com","null"],
     allow_methods=["POST", "OPTIONS"],
     allow_headers=["Content-Type"],
 )
@@ -22,7 +22,7 @@ try:
     corpus = load_corpus(processed_path="data/processed/clean_data_merged.json")
     chunks = get_chunks(corpus) # we need the rag_summarizer (LLM) to respond with more accurate summary based on the given sources, so we need to break up the raw_content to chunks
 except Exception as e:
-        print(f"An error occurred (chunks): {str(e)}")       
+    print(f"An error occurred (chunks): {str(e)}")       
 
 def rag_summarizer(query, results):
     model = "llama3.2:3b"
