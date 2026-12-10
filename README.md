@@ -389,6 +389,18 @@ The [demo results JSON](https://github.com/yinychan/mental-health-resource-navig
 
 Run `python3 evaluation.py --self-test` from the evaluation branch to check the metric implementation. To verify the demo scores, use the saved `resource_rankings`, filter the judgments to the indexed resources, apply `metrics_at_k` to each query, and average across queries.
 
+## Demo
+
+A working demo can be accessed online. 
+
+(Note: over a VPS CPU, queries take about a minute to respond because it is running Ollama)
+
+- Interface: https://yinychan.github.io/mental-health-resource-navigator/
+- API test: https://rag-api.madebyyin.com/docs
+    - Click on the green "/search" bar
+    - Click "Try it out" button
+    - Enter your request body
+
 ## Limitations and Future Work
 
 One of the main limitations of our project is the size of the dataset. Given the time constraints, we decided to focus on five mental health categories rather than trying to cover a larger range of topics. Expanding the dataset would allow us to provide more resources for each category and support a wider range of user queries.
@@ -411,6 +423,7 @@ Given more time, we would like to:
 - Incorporate a reranker to determine whether it improves retrieval performance
 - Improve the efficiency of embedding generation and index updates as the dataset grows
 - Evaluate the quality and accuracy of the generated responses in addition to the retrieval results
+- Experiment with optimization through caching repeated searches and streaming answer generation
 
 ## Team Contributions
 
