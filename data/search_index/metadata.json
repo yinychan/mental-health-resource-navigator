@@ -1,0 +1,6 @@
+{
+  "model_name": "nomic-embed-text",
+  "chunk_size": 1200,
+  "chunk_count": 839,
+  "embedding_dimensions": 768
+}
