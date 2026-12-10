@@ -157,7 +157,7 @@ if __name__ == '__main__':
     elif args.rankings:
         results = evaluate(
             load_json('evaluation_queries.json'),
-            load_json('data/curated.json'),
+            load_json('../data/curated.json'),
             load_json('relevance_judgments.json'),
             load_json(args.rankings)
         )

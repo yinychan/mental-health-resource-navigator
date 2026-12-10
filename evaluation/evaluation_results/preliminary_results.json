@@ -1,0 +1,45 @@
+{
+  "status": "preliminary",
+  "judgment_source": "AI-assisted draft",
+  "human_review_completed": false,
+  "queries": 25,
+  "resources": 150,
+  "retrieval_commit": "cb70100",
+  "evaluation_commit": "9ce7d35",
+  "results": {
+    "BM25": {
+      "@3": {
+        "Precision": 0.84,
+        "Recall": 0.061604495244468795,
+        "nDCG": 0.5185035930470574
+      },
+      "@5": {
+        "Precision": 0.752,
+        "Recall": 0.0909106672425733,
+        "nDCG": 0.5212672362678953
+      },
+      "@10": {
+        "Precision": 0.656,
+        "Recall": 0.1507046523784857,
+        "nDCG": 0.5160040153426375
+      }
+    },
+    "Semantic Retrieval": {
+      "@3": {
+        "Precision": 0.96,
+        "Recall": 0.06833945449744938,
+        "nDCG": 0.8071155638788273
+      },
+      "@5": {
+        "Precision": 0.968,
+        "Recall": 0.11455843148842297,
+        "nDCG": 0.824665285039948
+      },
+      "@10": {
+        "Precision": 0.92,
+        "Recall": 0.21591598490812175,
+        "nDCG": 0.8129247841873511
+      }
+    }
+  }
+}

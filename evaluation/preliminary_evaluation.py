@@ -1,11 +1,11 @@
 import json
 from copy import deepcopy
 from pathlib import Path
-from evaluation import load_json, evaluate
+from evaluation.evaluation import load_json, evaluate
 
-queries = load_json("evaluation_queries.json")
+queries = load_json("evaluation/evaluation_queries.json")
 documents = load_json("data/curated.json")
-judgments = load_json("relevance_judgments.json")
+judgments = load_json("evaluation/relevance_judgments.json")
 
 # Use a temporary in-memory copy for preliminary evaluation.
 # This does not indicate that human review was completed.
@@ -15,8 +15,8 @@ for j in draft_judgments:
     j["reviewed"] = True
 
 methods = {
-    "BM25": "bm25_rankings.json",
-    "Semantic Retrieval": "dense_rankings.json"
+    "BM25": "evaluation/evaluation_results/bm25_rankings.json",
+    "Semantic Retrieval": "evaluation/evaluation_results/dense_rankings.json"
 }
 
 results = {}
@@ -57,7 +57,7 @@ output = {
     "results": results
 }
 
-Path("preliminary_results.json").write_text(
+Path("evaluation/evaluation_results/preliminary_results.json").write_text(
     json.dumps(output, indent=2) + "\n"
 )
 

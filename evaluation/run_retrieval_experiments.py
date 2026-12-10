@@ -12,17 +12,17 @@ parser.add_argument(
 args = parser.parse_args()
 
 corpus = load_corpus(
-    processed_path="data/processed/clean_data_20261203-211736.json"
+    processed_path="data/processed/clean_data_merged.json"
 )
 
 queries = json.loads(
-    Path("evaluation_queries.json").read_text()
+    Path("evaluation/evaluation_queries.json").read_text()
 )
 
 doc_ids = {doc["id"] for doc in corpus}
 
-assert len(corpus) == 150
-assert len(doc_ids) == 150
+assert len(corpus) == 146
+assert len(doc_ids) == 146
 assert len(queries) == 25
 assert len({q["id"] for q in queries}) == 25
 
@@ -52,7 +52,7 @@ for q in queries:
 
     print(f'Query {q["id"]}: {ids}')
 
-output = Path(f"{args.method}_rankings.json")
+output = Path(f"evaluation/evaluation_results/{args.method}_rankings.json")
 
 output.write_text(
     json.dumps(rankings, indent=2) + "\n"
