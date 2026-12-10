@@ -3,10 +3,10 @@ from retrieval.bm25 import BM25Retriever
 from retrieval.dense_retrieval import DenseRetriever
 
 class HybridRetriever:
-    def __init__(self, corpus, k = 60):
+    def __init__(self, corpus, k = 60, bm25_retriever=None, dense_retriever=None):
         self.corpus = corpus
-        self.bm25 = BM25Retriever(corpus)
-        self.dense = DenseRetriever(corpus)
+        self.bm25 = bm25_retriever or BM25Retriever(corpus)
+        self.dense = dense_retriever or DenseRetriever(corpus) # use the retriever that's passed, this should already be the embedded chunks
         self.k = k
 
     def search(self, query, top_k = 5):

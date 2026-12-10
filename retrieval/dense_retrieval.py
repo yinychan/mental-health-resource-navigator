@@ -3,46 +3,38 @@ import numpy as np
 from retrieval.data_loader import load_corpus
 
 class DenseRetriever:
-    def __init__(self, corpus, model_name = "nomic-embed-text"):
+    def __init__(self, corpus, model_name = "nomic-embed-text", embeddings=None):
         self.corpus = corpus
         self.model_name = model_name
 
-        # use the same search text as bm25
-        self.documents = [
-            "search_document: " + doc["search_text"]
-            for doc in corpus
-        ]
+        if embeddings is None: # if we haven't run postprocess_corpus embeddings don't exist yet
+            documents = [
+                "search_document: " + doc["search_text"]
+                for doc in corpus
+            ]
 
-        ## START need to be able to pass in chunks instead of entire document
-        embeddings = []
-        batch_size = 8
+            ## START need to be able to pass in chunks instead of entire document
+            vectors = []
+            batch_size = 8
 
-        for start in range(0, len(self.documents), batch_size):
-            # embedding 8 sentences at a time instead of the entire document
-            print("Generating chunk embedding")
-            batch = self.documents[start:start + batch_size] 
-            response = ollama.embed(model=self.model_name, input=batch)
+            for start in range(0, len(documents), batch_size):
+                # embedding 8 sentences at a time instead of the entire document
+                print("Generating chunk embedding", flush=True)
+                batch = documents[start:start + batch_size] 
+                response = ollama.embed(model=self.model_name, input=batch)
 
-            # collecting vectors in document order
-            embeddings.extend(response["embeddings"])  
+                # collecting vectors in document order
+                vectors.extend(response["embeddings"])
         
-        # convert embeddings into matrix
-        self.embeddings = np.array(embeddings)
-        ## END 
-        
-        # use ollama to convert each document into a vector embedding
-        # the search_document prefix tells the model we are embedding documents
-        # print("Generating document embeddings")
-        # response = ollama.embed(
-        #     model = self.model_name,
-        #     input = self.documents
-        # )
+            # convert embeddings into matrix
+            embeddings = np.array(vectors)
+        else:
+            embeddings = np.asarray(embeddings)
+            ## END 
 
-        # convert the returned embeddings into a numpy array
-        # self.embeddings = np.array(response["embeddings"])
         # normalize document embeddings to calculate cosine similarity
-        self.embeddings = self.embeddings / np.linalg.norm(
-            self.embeddings, axis = 1, keepdims = True
+        self.embeddings = embeddings / np.linalg.norm(
+            embeddings, axis = 1, keepdims = True
         )
 
     def search(self, query, top_k = 5):
