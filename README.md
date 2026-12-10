@@ -71,8 +71,12 @@ Implementation: `preprocess_corpus.py`
 ### Installation
 
 #### Required packages
-Run: 
-```pip install -r requirements-preprocess.txt```
+
+Run:
+
+```bash
+pip install -r requirements-preprocess.txt
+```
 
 ### Running the Preprocessing Pipeline
 
@@ -89,6 +93,22 @@ python preprocess_corpus.py
 ```
 
 The finalized dataset is already included in the repository, so users do not need to rerun preprocessing to use the retrieval system.
+
+### Postprocessing
+
+Rather than passing entire documents to the retrieval methods, we split the content into smaller chunks based on sentence boundaries. This allows us to retrieve more relevant passages and generate more focused responses.
+
+The postprocessing script splits the finalized corpus into chunks, generates embeddings using Ollama's `nomic-embed-text` model, and stores the embeddings along with their corresponding metadata.
+
+After installing the main dependencies and preparing Ollama, run the postprocessing script from the project root:
+
+```bash
+python postprocess_corpus.py
+```
+
+The embeddings and metadata are stored in `data/search_index/` and are already included in the repository, so users do not need to rerun postprocessing to use the application.
+
+Implementation: `postprocess_corpus.py`
 
 ## Retrieval Implementation
 
@@ -120,6 +140,8 @@ Implementation: `retrieval/bm25.py`
 Dense retrieval captures semantic similarities between user queries and resources using the `nomic-embed-text` embedding model through Ollama.
 
 In the search API, each indexed chunk is represented by a 768-dimensional embedding. The user's query is embedded with the same model. The standalone retrieval module can also encode whole resources.
+
+The corpus embeddings are generated during postprocessing and stored in `data/search_index/`, so they do not need to be regenerated each time the application starts.
 
 Both document and query embeddings are normalized, and cosine similarity is used to rank resources.
 
@@ -168,9 +190,11 @@ Retrievers are cached after initialization so that they do not have to be rebuil
 
 ### Content Chunking
 
-The processed resource content is divided into smaller chunks of up to 1,200 characters before being passed to the retrieval system in the search API.
+The processed resource content is divided into smaller chunks of up to 1,200 characters during postprocessing.
 
-Chunking allows the system to retrieve more focused passages rather than relying exclusively on entire documents. The standalone retrieval modules can also be run at the resource level.
+Chunking allows the system to retrieve more focused passages rather than relying exclusively on entire documents. The chunks and their embeddings are prepared ahead of time and stored in `data/search_index/` for use by the search API.
+
+The standalone retrieval modules can also be run at the resource level.
 
 Implementation: `utils/chunking.py`
 
@@ -232,33 +256,42 @@ The optional preprocessing dependencies are:
 | `trafilatura` | Webpage text extraction |
 | `youtube-transcript-api` | YouTube transcript retrieval |
 
+The finalized corpus, chunk embeddings, and corresponding metadata are already included in the repository. Preprocessing and postprocessing are not required to run the application locally.
+
 ## Search
 
 ### Search API
 
 #### Required packages
-Run (for macOS/Linux): 
+
+Run (for macOS/Linux):
+
 ```
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
+
 Install and prepare Ollama
+
 ```
 ollama pull llama3.2:3b
 ollama pull nomic-embed-text
 ```
 
 #### Run FastAPI
-Start FastAPI to access ```/search``` endpoint:
+
+Start FastAPI to access `/search` endpoint:
+
 ```
 .venv/bin/python -m uvicorn api:app --reload
 ```
 
-Then open ```http://127.0.0.1:8000/docs``` to test the API.
+Then open `http://127.0.0.1:8000/docs` to test the API.
+
 - Click on the green "/search" dropdown
 - Click "Try it out"
-- Enter your query. ```top_k``` and ```retrieval``` params are optional
+- Enter your query. `top_k` and `retrieval` params are optional
 - Click "Execute"
 - Scroll down to responses
 
@@ -269,7 +302,6 @@ Drag `index.html` into a new browser tab. After starting the `/search` endpoint,
 At the bottom of `index.html`, check that `const searchURL = "http://127.0.0.1:8000/search"` is the correct endpoint URL for you.
 
 Enter a natural-language question or select a suggested query. Use the controls above the search box to switch between **BM25**, **Dense**, and **Hybrid**, and request **Top 5**, **Top 10**, or **Top 20** results. The page shows a generated answer and links to the original sources in the References section. References are deduplicated by resource ID, so the list may contain fewer entries than the requested cutoff.
-
 
 ## Running the Retrieval Modules
 
@@ -357,7 +389,6 @@ The [demo results JSON](https://github.com/yinychan/mental-health-resource-navig
 
 Run `python3 evaluation.py --self-test` from the evaluation branch to check the metric implementation. To verify the demo scores, use the saved `resource_rankings`, filter the judgments to the indexed resources, apply `metrics_at_k` to each query, and average across queries.
 
-
 ## Limitations and Future Work
 
 One of the main limitations of our project is the size of the dataset. Given the time constraints, we decided to focus on five mental health categories rather than trying to cover a larger range of topics. Expanding the dataset would allow us to provide more resources for each category and support a wider range of user queries.
@@ -366,7 +397,7 @@ There were also some challenges with extracting text from webpages. Some website
 
 The relevance judgments were AI-assisted with human review, and full review remains incomplete. Completing that review would give us more confidence in the retrieval metrics.
 
-Dense and hybrid retrieval also require embeddings to be generated through Ollama. This can increase the initialization time, particularly if we expand the dataset to include more resources.
+Generating embeddings can be time-consuming, particularly if we expand the dataset to include more resources. To reduce initialization time, we generate and store the corpus embeddings ahead of time. The search index will need to be updated whenever changes are made to the corpus.
 
 Since the application retrieves chunks of resources, multiple results may come from the same resource. In the future, we could explore different ways to combine scores across chunks and reduce repeated results.
 
@@ -378,7 +409,7 @@ Given more time, we would like to:
 - Experiment with different embedding models
 - Explore different retrieval parameters and weighting strategies for hybrid retrieval
 - Incorporate a reranker to determine whether it improves retrieval performance
-- Improve the efficiency of embedding generation and storage
+- Improve the efficiency of embedding generation and index updates as the dataset grows
 - Evaluate the quality and accuracy of the generated responses in addition to the retrieval results
 
 ## Team Contributions
@@ -386,20 +417,24 @@ Given more time, we would like to:
 All three team members helped collect and curate the mental health resources and contributed to the planning and development of the project.
 
 ### Anushka Gami
+
 - Implemented the data loader to combine the curated dataset with the preprocessed data
 - Implemented BM25, dense semantic retrieval using Ollama, and hybrid retrieval using RRF
 - Tested the three retrieval methods and updated the data loader to work with the finalized dataset
 - Put together the project documentation
 
 ### Baobao Li
+
 - Created the evaluation queries and relevance judgments
 - Implemented the evaluation metrics (Precision, Recall, and nDCG)
 - Ran experiments to compare the performance of the three retrieval methods
 - Documented the evaluation process and results
 
 ### Yin Yin Chan
+
 - Developed the preprocessing script to extract text from webpages and retrieve video transcripts
 - Cleaned the data and put together the finalized corpus
+- Implemented postprocessing to generate and store chunk embeddings and metadata
 - Implemented content chunking, the search API, and the RAG summarizer
 - Built the web interface and tied the different components of the project together
 - Worked on making the application accessible online
