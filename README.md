@@ -119,7 +119,7 @@ Implementation: `retrieval/bm25.py`
 
 Dense retrieval captures semantic similarities between user queries and resources using the `nomic-embed-text` embedding model through Ollama.
 
-Each resource is represented as a 768-dimensional vector. The user's query is converted into an embedding using the same model.
+In the search API, each indexed chunk is represented by a 768-dimensional embedding. The user's query is embedded with the same model. The standalone retrieval module can also encode whole resources.
 
 Both document and query embeddings are normalized, and cosine similarity is used to rank resources.
 
@@ -264,9 +264,12 @@ Then open ```http://127.0.0.1:8000/docs``` to test the API.
 
 ## Interface
 
-Drag ```index.html``` into a new browser tab. After starting the ```/search``` endpoint, you can run this app locally.
+Drag `index.html` into a new browser tab. After starting the `/search` endpoint, you can run this app locally.
 
-At the bottom of ```index.html```, check that ```const searchURL = "http://127.0.0.1:8000/search"``` is the correct endpoint URL for you.
+At the bottom of `index.html`, check that `const searchURL = "http://127.0.0.1:8000/search"` is the correct endpoint URL for you.
+
+Enter a natural-language question or select a suggested query. Use the controls above the search box to switch between **BM25**, **Dense**, and **Hybrid**, and request **Top 5**, **Top 10**, or **Top 20** results. The page shows a generated answer and links to the original sources in the References section. References are deduplicated by resource ID, so the list may contain fewer entries than the requested cutoff.
+
 
 ## Running the Retrieval Modules
 
@@ -314,124 +317,46 @@ Retrieval scores are not directly comparable across the three methods because ea
 
 ## Retrieval Evaluation
 
-The following evaluation documentation describes the original 150-resource dataset and initial evaluation setup. The preliminary results and subsequent progress are noted below.
-
 ### Evaluation Dataset
 
-The evaluation dataset contains 25 natural-language queries,
-with five queries for each of the following categories:
+We evaluated 25 natural-language queries, with five each for ADHD, autism, anxiety, depression, and stress and burnout.
 
-- ADHD
-- Autism
-- Anxiety
-- Depression
-- Stress & Burnout
-
-The resource corpus currently contains 150 curated resources.
-
-### Files
-
-- `evaluation_queries.json`: Evaluation queries
-- `relevance_judgments.json`: Draft relevance judgments
-- `evaluation.py`: Retrieval evaluation metrics
+The [catalog](data/curated.json) contains 150 resources. The demo at commit [`91bd0e2`](https://github.com/yinychan/mental-health-resource-navigator/tree/91bd0e2665de28fe16ccbae3bf118f18a928e2ad) indexed 146 resources as 839 chunks. Resource IDs 47, 48, 59, and 60 were outside the index. All three methods used the same 146 indexed resources.
 
 ### Relevance Judgments
 
-We use three relevance levels:
+The [judgments](https://github.com/yinychan/mental-health-resource-navigator/blob/aed1b0abf8431d7d592c4ef5f6aee022b1fbe767/relevance_judgments.json) are AI-assisted with human review. The scope of human review is unspecified in the results record, and full human review remains incomplete. The demo run used judgment commit [`aed1b0a`](https://github.com/yinychan/mental-health-resource-navigator/commit/aed1b0abf8431d7d592c4ef5f6aee022b1fbe767).
 
-- 0: Not relevant
-- 1: Partially relevant
-- 2: Highly relevant
+Grades are 0 for irrelevant, 1 for partially relevant, and 2 for highly relevant. Omitted resources receive grade 0.
 
-Resources not listed in a completed judgment are treated as
-non-relevant.
+### Evaluation Protocol
 
-The initial relevance judgments are AI-assisted drafts based
-on resource titles, descriptions, and tags. Human review is
-required before formal evaluation.
+We compared BM25, Dense retrieval with `nomic-embed-text`, and Hybrid retrieval using reciprocal rank fusion. For each query and method, we kept the first occurrence of each resource ID within the returned top 10 hits. Precision uses the requested cutoff as its denominator. Recall and nDCG are calculated against judgments for the 146 indexed resources.
 
-The `reviewed` field should only be set to true after
-human review is completed.
+Precision and recall treat grades 1 and 2 as relevant. nDCG uses graded relevance. We report averages across all 25 queries.
 
-### Evaluation Metrics
+### Demo Results
 
-The evaluation module calculates:
+| Method | Cutoff | Precision | Recall | nDCG |
+| --- | ---: | ---: | ---: | ---: |
+| BM25 | 3 | 0.7867 | 0.0572 | 0.5680 |
+| BM25 | 5 | 0.7600 | 0.0917 | 0.5786 |
+| BM25 | 10 | 0.4640 | 0.1103 | 0.4757 |
+| Dense | 3 | **0.9333** | 0.0657 | **0.8083** |
+| Dense | 5 | 0.8080 | 0.0933 | **0.7633** |
+| Dense | 10 | 0.4520 | 0.1037 | 0.6072 |
+| Hybrid | 3 | 0.9067 | **0.0663** | 0.7198 |
+| Hybrid | 5 | **0.8640** | **0.1046** | 0.7100 |
+| Hybrid | 10 | **0.7880** | **0.1888** | **0.6964** |
 
-- Precision@K
-- Recall@K
-- nDCG@K
+Hybrid led on all three metrics at cutoff 10. Dense had the highest nDCG at cutoffs 3 and 5. BM25, Dense, and Hybrid returned an average of 6.64, 4.72, and 10.00 distinct resources after deduplication, respectively.
 
-The default K values are 3, 5, and 10.
+### Result Files and Verification
 
-For Precision and Recall, relevance scores of 1 and 2
-are both considered relevant. nDCG uses graded relevance.
+The [demo results JSON](https://github.com/yinychan/mental-health-resource-navigator/blob/4156d7512d5df8f0b45f4d48dfea67576c78d8c7/evaluation_results/preliminary_results.json) stores the metrics under `results`, per-query rankings under `resource_rankings`, and the dataset and commit information needed to identify the run. The separate `bm25_rankings.json` and `dense_rankings.json` files are from the earlier preliminary experiment.
 
-Metrics are averaged across all evaluation queries.
+Run `python3 evaluation.py --self-test` from the evaluation branch to check the metric implementation. To verify the demo scores, use the saved `resource_rankings`, filter the judgments to the indexed resources, apply `metrics_at_k` to each query, and average across queries.
 
-### Running Tests
-
-Run the metric self-test:
-
-    python evaluation.py --self-test
-
-### Evaluating Retrieval Methods
-
-Each retrieval method should produce a JSON file mapping
-query IDs to ranked resource IDs.
-
-Example format:
-
-    {
-      "1": [19, 26, 20, 27, 29, 24, 18, 22, 30, 25],
-      "2": [19, 10, 18, 20, 27, 15, 2, 21, 22, 30]
-    }
-
-This example is illustrative only.
-
-The actual rankings file must contain all 25 query IDs,
-with at least 10 unique ranked resource IDs per query.
-
-After relevance judgments have been reviewed, run:
-
-    python evaluation.py --rankings bm25_rankings.json
-
-Other retrieval methods can be evaluated using the same
-command with their corresponding ranking files.
-
-All methods should use the same corpus, queries,
-relevance judgments, and evaluation settings.
-
-### Current Status (Initial Evaluation)
-
-- Evaluation queries completed
-- AI-assisted draft relevance judgments completed
-- Evaluation metrics implemented
-- Metric self-tests passed
-- Synthetic integration test passed
-- Human relevance review pending
-- Retrieval system integration pending
-- Actual retrieval comparison pending
-
-Synthetic test results are not actual retrieval
-performance results.
-
-### Preliminary Evaluation Results
-
-The initial evaluation of BM25 and dense retrieval was conducted using the original corpus of 150 resources and AI-assisted relevance judgments.
-
-The results at K=5 were:
-
-| Metric | BM25 | Dense Retrieval |
-| --- | ---: | ---: |
-| Precision@5 | 0.4240 | 0.7520 |
-| Recall@5 | 0.1564 | 0.2631 |
-| nDCG@5 | 0.3692 | 0.7513 |
-
-Dense retrieval performed better than BM25 across all nine evaluation metrics in the preliminary experiments.
-
-These results suggest that semantic retrieval may be better suited for natural language queries, where users may describe their concerns using different terminology than what appears in the resources.
-
-These results are preliminary and do not reflect the finalized corpus of 146 resources or the chunk-based search API.
 
 ## Limitations and Future Work
 
@@ -439,7 +364,7 @@ One of the main limitations of our project is the size of the dataset. Given the
 
 There were also some challenges with extracting text from webpages. Some websites blocked scraping requests, so we had to rely on the manually entered descriptions for those resources. These descriptions may not contain as much information as the full articles.
 
-Another limitation is that the initial relevance judgments were AI-assisted. While this helped us evaluate the retrieval methods within our time constraints, manually reviewing the judgments would help us better assess whether the retrieved resources are actually relevant to the user's query.
+The relevance judgments were AI-assisted with human review, and full review remains incomplete. Completing that review would give us more confidence in the retrieval metrics.
 
 Dense and hybrid retrieval also require embeddings to be generated through Ollama. This can increase the initialization time, particularly if we expand the dataset to include more resources.
 
@@ -469,7 +394,7 @@ All three team members helped collect and curate the mental health resources and
 ### Baobao Li
 - Created the evaluation queries and relevance judgments
 - Implemented the evaluation metrics (Precision, Recall, and nDCG)
-- Ran experiments to compare the performance of the retrieval methods
+- Ran experiments to compare the performance of the three retrieval methods
 - Documented the evaluation process and results
 
 ### Yin Yin Chan
