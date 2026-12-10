@@ -13,6 +13,21 @@ The project compares three information retrieval approaches:
 
 Our objective is to evaluate how effectively each retrieval method identifies relevant resources and determine whether combining keyword-based and semantic search improves retrieval performance.
 
+## Contents
+- [Project Overview](#project-overview)
+- [Dataset](#dataset)
+- [Data Preprocessing](#data-preprocessing)
+- [Retrieval Implementation](#retrieval-implementation)
+- [Backend Implementation](#backend-implementation)
+- [Installation and Setup](#installation-and-setup)
+- [Search](#search)
+- [Interface](#interface)
+- [Running the Retrieval Modules](#running-the-retrieval-modules)
+- [Retrieval Evaluation](#retrieval-evaluation)
+- [Demo](#demo)
+- [Limitations and Future Work](#limitations-and-future-work)
+- [Team Contributions](#team-contributions)
+
 ## Dataset
 
 The dataset consists of 150 manually curated mental health resources across five categories:
