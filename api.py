@@ -1,14 +1,16 @@
+import json
+from pathlib import Path
+import numpy as np
+
 from ollama import chat
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from threading import Lock
 
-from retrieval.data_loader import load_corpus
 from retrieval.dense_retrieval import DenseRetriever
 from retrieval.bm25 import BM25Retriever
 from retrieval.hybrid_retrieval import HybridRetriever
-from utils.chunking import get_chunks
 
 app = FastAPI()
 app.add_middleware(
@@ -18,11 +20,19 @@ app.add_middleware(
     allow_headers=["Content-Type"],
 )
 
-try:
-    corpus = load_corpus(processed_path="data/processed/clean_data_merged.json")
-    chunks = get_chunks(corpus) # we need the rag_summarizer (LLM) to respond with more accurate summary based on the given sources, so we need to break up the raw_content to chunks
-except Exception as e:
-    print(f"An error occurred (chunks): {str(e)}")       
+# we need to load the embedded chunks from postprocess_corpus instead now.
+ROOT = Path(__file__).resolve().parent
+INDEX_DIR = ROOT / "data/search_index"
+
+with (INDEX_DIR / "chunks.json").open(encoding="utf-8") as f:
+    chunks = json.load(f)
+
+embeddings = np.load(INDEX_DIR / "embeddings.npy")
+
+# create the retrievers once the API starts
+dense_retriever = DenseRetriever(chunks, embeddings=embeddings)
+bm25_retriever = BM25Retriever(chunks)
+hybrid_retriever = HybridRetriever(chunks, bm25_retriever=bm25_retriever, dense_retriever=dense_retriever)     
 
 llm_lock = Lock()
 
@@ -68,24 +78,11 @@ class SearchRequest(BaseModel):
 
 # Caching retriever method types
 # Lock to prevent multiple threads from interrupting eachother when run concurrently
-retrievers = {}
-retriever_lock = Lock()
-
-def get_retriever(method):
-    if method not in ("bm25", "dense", "hybrid"):
-        method = "bm25"
-
-    with retriever_lock:
-        if method not in retrievers:
-            match method:
-                case "bm25":
-                    retrievers[method] = BM25Retriever(chunks)
-                case "dense":
-                    retrievers[method] = DenseRetriever(chunks)
-                case "hybrid":
-                    retrievers[method] = HybridRetriever(chunks)
-
-        return retrievers[method]
+retrievers = {
+    "bm25": bm25_retriever,
+    "dense": dense_retriever,
+    "hybrid": hybrid_retriever,
+}
 
 @app.post("/search")
 def search(request: SearchRequest):
@@ -94,7 +91,7 @@ def search(request: SearchRequest):
     if not query:
         raise HTTPException(status_code=422, detail="Query cannot be blank")
 
-    retriever = get_retriever(request.retrieval)
+    retriever = retrievers.get(request.retrieval, retrievers["bm25"])
     results = retriever.search(query, top_k=request.top_k)
 
     return {
